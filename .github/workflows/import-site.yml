@@ -1,0 +1,151 @@
+name: Import clone site
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-site.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch clone files and commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          base='https://gamesemu-clone-ngfodh-preview.freebuff.site'
+          fetch() {
+            mkdir -p $(dirname $1)
+            curl -fsSL --retry 5 --retry-delay 3 --connect-timeout 20 -A 'curl/8.5.0' $base/$1 -o $1
+          }
+          D='assets/library/browser-battlefield-6'; for f in background.webp icon.webp logo.png platform.png; do fetch $D/$f; done
+          D='assets/library/browser-black-myth-wukong'; for f in background.webp icon.webp logo.png platform.png; do fetch $D/$f; done
+          D='assets/library/browser-cyberpunk-2077'; for f in background.webp icon.webp logo.png platform.png; do fetch $D/$f; done
+          D='assets/library/browser-ea-sports-fc-27'; for f in clean-background-1440p.webp reference-icon.png reference-logo.png reference-platform.png; do fetch $D/$f; done
+          D='assets/library/browser-elden-ring'; for f in background.webp icon.webp logo.png platform.png; do fetch $D/$f; done
+          D='assets/library/browser-forza-horizon-5'; for f in background.webp icon.webp logo.png platform.png; do fetch $D/$f; done
+          D='assets/library/browser-forza-horizon-6'; for f in background.webp icon.webp logo.png platform.png; do fetch $D/$f; done
+          D='assets/library/browser-god-of-war-ragnarok'; for f in background.webp icon.webp logo.png platform.png; do fetch $D/$f; done
+          D='assets/library/browser-grand-theft-auto-v'; for f in background.webp icon.webp logo.png platform.png; do fetch $D/$f; done
+          D='assets/library/browser-grand-theft-auto-vi'; for f in background.webp icon.webp logo.png platform.png; do fetch $D/$f; done
+          D='assets/library/browser-hogwarts-legacy'; for f in background.webp icon.webp logo.png platform.png; do fetch $D/$f; done
+          D='assets/library/browser-marvels-spider-man-2'; for f in background.webp icon.webp logo.png platform.png; do fetch $D/$f; done
+          D='assets/library/browser-red-dead-redemption-2'; for f in background.webp game-logo.png icon.webp platform.png; do fetch $D/$f; done
+          D='assets/library/browser-the-last-of-us-part-ii-remastered'; for f in background.webp icon.webp logo.png platform.png; do fetch $D/$f; done
+          D='assets/library/steam-4099820'; for f in hero.jpg logo.png; do fetch $D/$f; done
+          D='assets/validation-stops'; for f in please-wait.png; do fetch $D/$f; done
+          for f in browser-catalog.json browser-defaults.json favicon.svg index.html; do fetch $f; done
+          D='css'; for f in base.gs_v_d955c0ac3e6f8345cb49_license_rev_24df8477c61e1ae1ba3b.css boot.gs_v_d955c0ac3e6f8345cb49_license_rev_24df8477c61e1ae1ba3b.css home.gs_v_d955c0ac3e6f8345cb49_license_rev_24df8477c61e1ae1ba3b.css library.gs_v_d955c0ac3e6f8345cb49_license_rev_24df8477c61e1ae1ba3b.css osk.gs_v_d955c0ac3e6f8345cb49_license_rev_24df8477c61e1ae1ba3b.css overlays.gs_v_d955c0ac3e6f8345cb49_license_rev_24df8477c61e1ae1ba3b.css quickmenu.gs_v_d955c0ac3e6f8345cb49_license_rev_24df8477c61e1ae1ba3b.css settings.gs_v_d955c0ac3e6f8345cb49_license_rev_24df8477c61e1ae1ba3b.css setup.gs_v_d955c0ac3e6f8345cb49_license_rev_24df8477c61e1ae1ba3b.css store.gs_v_d955c0ac3e6f8345cb49_license_rev_24df8477c61e1ae1ba3b.css whatsnew.gs_v_d955c0ac3e6f8345cb49_license_rev_24df8477c61e1ae1ba3b.css; do fetch $D/$f; done
+          D='fonts/sst'; for f in SST-Bold.otf SST-Light.otf SST-Medium.otf SST-Roman.otf SSTBold.TTF SSTLight.TTF SSTMedium.TTF SSTRg.TTF; do fetch $D/$f; done
+          D='js'; for f in dualshock.js media-runtime.gs_v_d955c0ac3e6f8345cb49_mobile_v_65778b76aac24b977e81_license_rev_24df8477c61e1ae1ba3b.js media-runtime.js mobile-rotate.js orientation-gate.js phone-preview.js pictureworker.js; do fetch $D/$f; done
+          D='simulations/battlefield-6/assets'; for f in graph.json media.json; do fetch $D/$f; done
+          D='simulations/battlefield-6'; for f in index.html; do fetch $D/$f; done
+          D='simulations/battlefield-6/logic'; for f in app.css app.js; do fetch $D/$f; done
+          D='simulations/black-myth-wukong/assets'; for f in graph.json; do fetch $D/$f; done
+          D='simulations/black-myth-wukong/frames'; for f in source-029000.webp; do fetch $D/$f; done
+          D='simulations/black-myth-wukong'; for f in index.html; do fetch $D/$f; done
+          D='simulations/black-myth-wukong/logic'; for f in app.css app.js; do fetch $D/$f; done
+          D='simulations/cyberpunk-2077/assets'; for f in graph.json; do fetch $D/$f; done
+          D='simulations/cyberpunk-2077'; for f in index.html; do fetch $D/$f; done
+          D='simulations/cyberpunk-2077/logic'; for f in app.css app.js; do fetch $D/$f; done
+          D='simulations/ea-sports-fc-27/assets'; for f in advance-footer.webp agreement-body.webp agreement-cancel.webp agreement-continue.webp avatar-content.webp back-footer.webp background.webp boot.webp club-0.webp club-1.webp club-2.webp club-3.webp club-4.webp club-5.webp club-6.webp club-name-0.webp club-name-1.webp club-name-2.webp club-name-3.webp club-name-4.webp club-name-5.webp club-name-6.webp components.json console-toast-clean.webp country-0.webp country-1.webp country-10.webp country-11.webp country-12.webp country-13.webp country-14.webp country-15.webp country-16.webp country-17.webp country-18.webp country-19.webp country-2.webp country-20.webp country-21.webp country-22.webp country-3.webp country-4.webp country-5.webp country-6.webp country-7.webp country-8.webp country-9.webp country-name-0.webp country-name-1.webp country-name-10.webp country-name-11.webp country-name-12.webp country-name-13.webp country-name-14.webp country-name-15.webp country-name-16.webp country-name-17.webp country-name-18.webp country-name-19.webp country-name-2.webp country-name-20.webp country-name-21.webp country-name-22.webp country-name-3.webp country-name-4.webp country-name-5.webp country-name-6.webp country-name-7.webp country-name-8.webp country-name-9.webp digit-5.webp digit-6.webp league-0.webp league-1.webp league-2.webp league-name-0.webp select-footer.webp selector-marker.webp setting-help-0.webp setting-help-1.webp setting-help-2.webp setting-help-3.webp setting-help-4.webp setting-label-0.webp setting-label-1.webp setting-label-2.webp setting-label-3.webp setting-label-4.webp settings-continue.webp settings-header.webp settings-language.webp title-brand.webp title-content.webp value-default.webp value-off.webp welcome-content.webp; do fetch $D/$f; done
+          D='simulations/ea-sports-fc-27/audio'; for f in menu-click-native.m4a welcome-bed-native.m4a; do fetch $D/$f; done
+          D='simulations/ea-sports-fc-27'; for f in config.json index.html; do fetch $D/$f; done
+          D='simulations/ea-sports-fc-27/frames'; for f in accessibility.webp agreement.webp avatar.webp boot.webp club.webp country.webp end.webp league.webp title.webp welcome.webp; do fetch $D/$f; done
+          D='simulations/ea-sports-fc-27/logic'; for f in app.js base-engine.js base-style.css config-validator.js input.js interface.css state.js viewport.css; do fetch $D/$f; done
+          D='simulations/elden-ring'; for f in index.html; do fetch $D/$f; done
+          D='simulations/forza-horizon-5/assets'; for f in graph.json; do fetch $D/$f; done
+          D='simulations/forza-horizon-5/frames'; for f in launch-artwork.webp; do fetch $D/$f; done
+          D='simulations/forza-horizon-5'; for f in index.html; do fetch $D/$f; done
+          D='simulations/forza-horizon-5/logic'; for f in app.css app.js playback-probe.js; do fetch $D/$f; done
+          D='simulations/forza-horizon-6/assets'; for f in graph.json; do fetch $D/$f; done
+          D='simulations/forza-horizon-6'; for f in index.html; do fetch $D/$f; done
+          D='simulations/forza-horizon-6/logic'; for f in app.css app.js; do fetch $D/$f; done
+          D='simulations/god-of-war-ragnarok'; for f in index.html; do fetch $D/$f; done
+          D='simulations/grand-theft-auto-v/assets'; for f in graph.json; do fetch $D/$f; done
+          D='simulations/grand-theft-auto-v'; for f in index.html; do fetch $D/$f; done
+          D='simulations/grand-theft-auto-v/logic'; for f in app.css app.js; do fetch $D/$f; done
+          D='simulations/grand-theft-auto-vi/assets'; for f in media-states.json video-graph.json; do fetch $D/$f; done
+          D='simulations/grand-theft-auto-vi'; for f in index.html; do fetch $D/$f; done
+          D='simulations/grand-theft-auto-vi/logic'; for f in media-loader.js video-app.js video-interface.css; do fetch $D/$f; done
+          D='simulations/hogwarts-legacy'; for f in index.html; do fetch $D/$f; done
+          D='simulations/marvels-spider-man-2'; for f in index.html; do fetch $D/$f; done
+          D='simulations/marvels-spider-man-2/logic'; for f in app.css app.js; do fetch $D/$f; done
+          D='simulations/minecraft/dashboard'; for f in background.webp icon.webp logo.png platform.png; do fetch $D/$f; done
+          D='simulations/minecraft/frames'; for f in end.png main.png opening.png worlds.png; do fetch $D/$f; done
+          D='simulations/minecraft'; for f in index.html; do fetch $D/$f; done
+          D='simulations/minecraft/logic'; for f in app.css app.js; do fetch $D/$f; done
+          D='simulations/nba-2k27/dashboard'; for f in background.webp icon.webp logo.png platform.png; do fetch $D/$f; done
+          D='simulations/nba-2k27/frames'; for f in stop-sdr.webp; do fetch $D/$f; done
+          D='simulations/nba-2k27'; for f in index.html; do fetch $D/$f; done
+          D='simulations/nba-2k27/logic'; for f in app.css app.js; do fetch $D/$f; done
+          D='simulations/red-dead-redemption-2/assets'; for f in media.json; do fetch $D/$f; done
+          D='simulations/red-dead-redemption-2'; for f in index.html; do fetch $D/$f; done
+          D='simulations/red-dead-redemption-2/logic'; for f in app.css app.js; do fetch $D/$f; done
+          D='simulations/roblox/dashboard'; for f in background.webp icon.webp logo.png platform.png; do fetch $D/$f; done
+          D='simulations/roblox/frames'; for f in end.png; do fetch $D/$f; done
+          D='simulations/roblox'; for f in index.html; do fetch $D/$f; done
+          D='simulations/roblox/logic'; for f in app.css app.js; do fetch $D/$f; done
+          D='simulations/the-last-of-us-part-ii-remastered'; for f in index.html; do fetch $D/$f; done
+          D='simulations/the-witcher-4/dashboard'; for f in background.webp icon.webp logo.png platform.png; do fetch $D/$f; done
+          D='simulations/the-witcher-4/frames'; for f in end.png opening.png; do fetch $D/$f; done
+          D='simulations/the-witcher-4'; for f in index.html; do fetch $D/$f; done
+          D='simulations/the-witcher-4/logic'; for f in app.css app.js; do fetch $D/$f; done
+          D='simulations/zelda/dashboard'; for f in icon.webp logo.png platform.png; do fetch $D/$f; done
+          D='simulations/zelda/dashboard/license-compliance/24df8477c61e1ae1ba3b/js'; for f in appearance.js background.js browser-bridge-z2.js browser-games-z2.js debug.js discord.js dualsense.js game-validation.js haptics.js i18n.js icons.js input.js mobile-touch.js patchnotes.js perflog.js power.js probe.js profiles.js ps5icons.js ps5media.js sound.js state.js steamfriends.js system.js thememusic.js updates.js util.js; do fetch $D/$f; done
+          D='simulations/zelda/dashboard/license-compliance/24df8477c61e1ae1ba3b/js/locales'; for f in de.js es.js fr.js pt.js; do fetch $D/$f; done
+          D='simulations/zelda/dashboard/license-compliance/24df8477c61e1ae1ba3b/js/ui'; for f in achievements.js avatar.js bootstage.js chat.js coldboot.js dialogs.js downloads.js explore.js filebrowser.js focusfx.js gameactions.js glyphs.js herobg.js lightbg.js offers-gate.js osk.js overlay.js pictures.js ps5light.js ps5particles.js psselect.js ripple.js rows.js sgdbkey.js slider.js steamgriddb.js tiles.js toast.js webpointer.js whatsnew.js; do fetch $D/$f; done
+          D='simulations/zelda/dashboard/license-compliance/24df8477c61e1ae1ba3b/js/views'; for f in boot.js captureEncoders.js downloads.js emulators.js gallery.js guide.js home.js quickmenu.js search.js settings.js settingsSchema.js setup.js soundstore.js storage.js store.js; do fetch $D/$f; done
+          D='simulations/zelda/dashboard/license-compliance/24df8477c61e1ae1ba3b/simulations/zelda/dashboard/modules'; for f in app-z2.js gamehub.js hub.js library.js; do fetch $D/$f; done
+          D='simulations/zelda/dashboard/mobile-approved/8d9a80f5a914a7c4e73f'; for f in browser.license_rev_24df8477c61e1ae1ba3b.css; do fetch $D/$f; done
+          D='simulations/zelda/frames'; for f in end.png opening.png; do fetch $D/$f; done
+          D='simulations/zelda'; for f in index.html; do fetch $D/$f; done
+          D='simulations/zelda/logic'; for f in app.css app.js; do fetch $D/$f; done
+          D='sounds'; for f in launch.wav; do fetch $D/$f; done
+          touch .nojekyll
+          cat > README.md <<'MD'
+# vHyp3r.github.io
+
+PS5-style game launcher clone of the browser frontend from `gamesemu.cv`.
+The launcher, game pages, fonts, artwork and small assets are served from this
+repository. Large game videos stream from the original public media host.
+
+**Live site:** https://vhyp3r.github.io/
+
+## Notes
+
+- Open in landscape. The home screen loads directly; click a game tile and
+  double-click it (or press Enter) to launch.
+- 15 playable browser simulations and 4 trailer pages are included.
+- Removed from the original: the 3-minute offers gate, ads, analytics, tracking
+  scripts, anti-debug guard and restrictive CSP.
+- This is a static site for GitHub Pages. GitHub Pages serves the files in this
+  repository root directly; `.nojekyll` keeps Jekyll out of the way.
+
+## Credits / notices
+
+- Launcher frontend: PS5 Game Launcher 2.0.0 portions from
+  https://github.com/arisqz/PS5-GameLauncher (MIT, Copyright (c) 2026 Aris).
+  The license notice is preserved in the source headers.
+- SST fonts are by Linotype/Monotype; their license notice is in the font
+  metadata and must be respected.
+- Game footage, artwork and marks belong to their respective publishers. The
+  clone was made with the permission the site owner granted to the requester.
+- Source workspace copy: `gamesemu-clone/` (includes `server.js`, mirror and
+  finalize scripts, and the Cloudflare Worker variant).
+MD
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if git diff --cached --quiet; then
+            echo 'No file changes to commit.'
+          else
+            git commit -m 'Publish GamesEmu clone to GitHub Pages' -m 'Downloaded the static site files from the preview deployment.' -m '🤖 Generated with Freebuff' -m 'Co-Authored-By: Freebuff <noreply@freebuff.com>'
+            git push origin HEAD:main
+          fi
