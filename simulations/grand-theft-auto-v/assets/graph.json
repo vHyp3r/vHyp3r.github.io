@@ -1,0 +1,315 @@
+{
+  "width": 3840,
+  "height": 2160,
+  "fps": 60,
+  "video": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/grand-theft-auto-v/videos/recording.mp4",
+  "states": {
+    "opening": {
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/grand-theft-auto-v/frames/opening.webp",
+      "frame": 408,
+      "time": 6.8,
+      "keyframe": 6.366667
+    },
+    "ending": {
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/grand-theft-auto-v/frames/ending.webp",
+      "frame": 35999,
+      "time": 599.9833333333333,
+      "keyframe": 595.533333
+    }
+  },
+  "sourceStart": 6.8,
+  "sourceEnd": 600.014,
+  "sourceKeyframe": 6.366667,
+  "videoStart": 0.032667,
+  "lead": 0.4660000000000002,
+  "stop": 593.68,
+  "flow": "Dashboard Lobby -> Play -> GTA V Launch -> recorded Driving -> recorded Fighting",
+  "authorization": "Owner clarification: use loby game for dashboard appearance, then launch startup/driving/fighting; do not invent missing menus or gameplay controls.",
+  "phases": [
+    {
+      "name": "startup",
+      "start": 6.8,
+      "end": 100.0
+    },
+    {
+      "name": "recorded-driving",
+      "start": 100.0,
+      "end": 360.0
+    },
+    {
+      "name": "recorded-fighting",
+      "start": 360.0,
+      "end": 372.0
+    },
+    {
+      "name": "recorded-driving",
+      "start": 372.0,
+      "end": 510.0
+    },
+    {
+      "name": "recorded-fighting",
+      "start": 510.0,
+      "end": 518.0
+    },
+    {
+      "name": "recorded-driving",
+      "start": 518.0,
+      "end": 550.0
+    },
+    {
+      "name": "recorded-fighting",
+      "start": 550.0,
+      "end": 592.0
+    },
+    {
+      "name": "recorded-movement",
+      "start": 592.0,
+      "end": 600.014
+    }
+  ],
+  "sources": {
+    "launch": {
+      "file": "games/Grand Theft Auto V/launch.mp4",
+      "bytes": 1474709268,
+      "sha256": "39f2c5801615a56d19acf2d4803abe77841640ab1b51638caf9d5bd962a7bdfe",
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "av1",
+          "codec_long_name": "Alliance for Open Media AV1",
+          "profile": "Main",
+          "level": 13,
+          "codec_type": "video",
+          "codec_tag_string": "av01",
+          "codec_tag": "0x31307661",
+          "mime_codec_string": "av01.0.13M.08.0.110.06.01.06.0",
+          "width": 3840,
+          "height": 2160,
+          "coded_width": 3840,
+          "coded_height": 2160,
+          "has_b_frames": 0,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "16:9",
+          "pix_fmt": "yuv420p",
+          "color_range": "tv",
+          "color_space": "smpte170m",
+          "color_transfer": "bt709",
+          "color_primaries": "smpte170m",
+          "id": "0x1",
+          "r_frame_rate": "60/1",
+          "avg_frame_rate": "60/1",
+          "time_base": "1/15360",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 9216000,
+          "duration": "600.000000",
+          "bit_rate": "19538007",
+          "nb_frames": "36000",
+          "extradata_size": 21,
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          },
+          "tags": {
+            "language": "und",
+            "handler_name": "ISO Media file produced by Google Inc."
+          }
+        },
+        {
+          "index": 1,
+          "codec_name": "opus",
+          "codec_long_name": "Opus (Opus Interactive Audio Codec)",
+          "codec_type": "audio",
+          "codec_tag_string": "Opus",
+          "codec_tag": "0x7375704f",
+          "mime_codec_string": "opus",
+          "sample_fmt": "fltp",
+          "sample_rate": "48000",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "bits_per_sample": 0,
+          "initial_padding": 336,
+          "seek_preroll": 3840,
+          "id": "0x2",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 28800672,
+          "duration": "600.014000",
+          "bit_rate": "116093",
+          "nb_frames": "30001",
+          "extradata_size": 19,
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          },
+          "tags": {
+            "language": "eng",
+            "handler_name": "SoundHandler"
+          }
+        }
+      ]
+    },
+    "lobby": {
+      "file": "games/Grand Theft Auto V/loby game.mp4",
+      "bytes": 38738674,
+      "sha256": "ae5f31c0d43b08186f0d76e8307345ecc32e3393e19fadd4e3ac2a34e07e63c3",
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "av1",
+          "codec_long_name": "Alliance for Open Media AV1",
+          "profile": "Main",
+          "level": 12,
+          "codec_type": "video",
+          "codec_tag_string": "av01",
+          "codec_tag": "0x31307661",
+          "mime_codec_string": "av01.0.12M.08.0.110.01.01.01.0",
+          "width": 2560,
+          "height": 1440,
+          "coded_width": 2560,
+          "coded_height": 1440,
+          "has_b_frames": 0,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "16:9",
+          "pix_fmt": "yuv420p",
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "id": "0x1",
+          "r_frame_rate": "60000/1001",
+          "avg_frame_rate": "60000/1001",
+          "time_base": "1/60000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 1800799,
+          "duration": "30.013317",
+          "bit_rate": "10205265",
+          "nb_frames": "1799",
+          "extradata_size": 21,
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          },
+          "tags": {
+            "language": "und",
+            "handler_name": "ISO Media file produced by Google Inc."
+          }
+        },
+        {
+          "index": 1,
+          "codec_name": "opus",
+          "codec_long_name": "Opus (Opus Interactive Audio Codec)",
+          "codec_type": "audio",
+          "codec_tag_string": "Opus",
+          "codec_tag": "0x7375704f",
+          "mime_codec_string": "opus",
+          "sample_fmt": "fltp",
+          "sample_rate": "48000",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "bits_per_sample": 0,
+          "initial_padding": 336,
+          "seek_preroll": 3840,
+          "id": "0x2",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 1440672,
+          "duration": "30.014000",
+          "bit_rate": "111428",
+          "nb_frames": "1501",
+          "extradata_size": 19,
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          },
+          "tags": {
+            "language": "eng",
+            "handler_name": "SoundHandler"
+          }
+        }
+      ]
+    }
+  },
+  "unsupported": [
+    "Neither recording contains an in-game lobby, pause menu, settings interface or selectable gameplay options. No such controls are drawn or invented.",
+    "Driving, fighting, phone use and camera moves remain the recorded actions, not independent physics or player-controlled combat.",
+    "The source startup includes approximately 93 seconds of its original loading sequence. It is preserved at normal speed.",
+    "The loby game recording is the PS5 dashboard appearance reference. Its later airfield gameplay is not spliced into the approved launch/driving/fighting flow.",
+    "No skip, seek, replay, pause or gameplay buttons are added. Existing dashboard Control Center pauses/resumes the mounted recording."
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "width": 3840,
+  "height": 2160,
+  "fps": 60,
+  "duration": 330.013016,
+  "start": 10.5,
+  "openingPrompt": 39.1,
+  "title": 50.483,
+  "menu": [
+    53.5,
+    78.7,
+    54.8,
+    55.6,
+    79.15,
+    79.5
+  ],
+  "settings": {
+    "Sound": 56.6,
+    "Controls": 58.1,
+    "Gameplay": 58.7,
+    "Graphics": 59.3,
+    "Video": 64.3,
+    "Language": 65.5,
+    "Additional Content": 69.4,
+    "Interface": 72.5
+  },
+  "johnny": [
+    69.4,
+    70.4
+  ],
+  "difficulty": [
+    82.5,
+    84.7
+  ],
+  "lifepath": [
+    100.4,
+    103.35,
+    97.4
+  ],
+  "lifepathNone": 88.5,
+  "body": [
+    108.2,
+    108.5
+  ],
+  "appearance": {
+    "presets": [
+      112.2,
+      115.4
+    ],
+    "eye-makeup": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      131.7,
+      132.5,
+      133.5,
+      134.5,
+      135.5
+    ],
+    "eye-colour": [
+      136.2,
+      137.6,
+      138.5
+    ],
+    "lip-style": [
+      142.5,
+      143.5
+    ],
+    "lip-colour": [
+      144.7,
+      145.6,
+      146.5
+    ],
+    "cheek-style": [
+      146.5,
+      147.5,
+      148.6
+    ],
+    "cheek-colour": [
+      149.5
+    ],
+    "hair-style": [
+      150.5
+    ],
+    "hair-colour": [
+      155.5,
+      157.3,
+      158.7,
+      159.5,
+      160.5,
+      162.5
+    ]
+  },
+  "appearanceBase": 111.7,
+  "appearanceFinal": 164.5,
+  "attributes": [
+    167.5,
+    177.3,
+    177.7,
+    178.4,
+    184.4,
+    184.8,
+    185.3,
+    190.5
+  ],
+  "summary": 199.45,
+  "dialogue1": [
+    229.5,
+    231.4
+  ],
+  "drinkHold": 239.4,
+  "dialogue2": 265.5,
+  "dialogue3": 297.05,
+  "tutorial": 304.5,
+  "movement": 308.7,
+  "unsupported": [
+    "Continue and Load Game saved-game destinations are not opened.",
+    "Credits, main-menu Additional Content and My Rewards destinations are not opened.",
+    "Gamma Correction, Control Scheme and Defaults dialogs are not opened.",
+    "Only settings values actually changed in the recording are available; other settings are readable source captures.",
+    "Only Easy and Normal difficulty previews are recorded; the chosen continuation is Normal.",
+    "Nomad and Corpo previews are available, but only the Streetkid continuation is recorded.",
+    "Both body previews are recorded, but only the feminine character creator continues.",
+    "Appearance and attribute changes use recorded configurations; unseen combinations and values are unavailable.",
+    "Dialogue alternatives not selected in the recording have no invented outcomes.",
+    "Free movement outside the recorded route is unavailable."
+  ],
+  "clips": {
+    "opening": [
+      10.5,
+      50.5
+    ],
+    "breach": [
+      50.5,
+      53.3
+    ],
+    "settings-open": [
+      55.7,
+      56.4
+    ],
+    "settings-close": [
+      76.8,
+      77.5
+    ],
+    "new-game": [
+      80.4,
+      82.5
+    ],
+    "difficulty-normal": [
+      83.4,
+      84.7
+    ],
+    "lifepath-entry": [
+      85.45,
+      88.5
+    ],
+    "streetkid-preview": [
+      89.4,
+      93.5
+    ],
+    "corpo-preview": [
+      93.45,
+      97.4
+    ],
+    "nomad-preview": [
+      97.35,
+      100.4
+    ],
+    "streetkid-return": [
+      100.35,
+      103.35
+    ],
+    "body-entry": [
+      103.3,
+      104.6
+    ],
+    "body-masculine": [
+      106.55,
+      106.95
+    ],
+    "body-feminine": [
+      108.2,
+      108.5
+    ],
+    "appearance-entry": [
+      108.85,
+      111.7
+    ],
+    "attributes-entry": [
+      165.85,
+      167.5
+    ],
+    "summary-entry": [
+      190.55,
+      199.45
+    ],
+    "load-story": [
+      199.45,
+      209.4
+    ],
+    "story-intro": [
+      209.4,
+      229.5
+    ],
+    "drink": [
+      232.25,
+      239.5
+    ],
+    "nose": [
+      239.4,
+      265.5
+    ],
+    "trouble": [
+      265.5,
+      297.05
+    ],
+    "stand": [
+      297.05,
+      304.5
+    ],
+    "tutorial-close": [
+      306.05,
+      308.7
+    ],
+    "walk": [
+      308.7,
+      330.013016
+    ],
+    "presets-1": [
+      112.2,
+      115.4
+    ],
+    "eye-makeup-1": [
+      118,
+      119
+    ],
+    "eye-makeup-2": [
+      119,
+      120
+    ],
+    "eye-makeup-3": [
+      120,
+      121
+    ],
+    "eye-makeup-4": [
+      121,
+      122
+    ],
+    "eye-makeup-5": [
+      122,
+      123
+    ],
+    "eye-makeup-6": [
+      123,
+      124
+    ],
+    "eye-makeup-7": [
+      124,
+      125
+    ],
+    "eye-makeup-8": [
+      125,
+      126
+    ],
+    "eye-makeup-9": [
+      126,
+      127
+    ],
+    "eye-makeup-10": [
+      127,
+      128
+    ],
+    "eye-makeup-11": [
+      128,
+      129
+    ],
+    "eye-makeup-12": [
+      129,
+      131.7
+    ],
+    "eye-makeup-13": [
+      131.7,
+      132.5
+    ],
+    "eye-makeup-14": [
+      132.5,
+      133.5
+    ],
+    "eye-makeup-15": [
+      133.5,
+      134.5
+    ],
+    "eye-makeup-16": [
+      134.5,
+      135.5
+    ],
+    "eye-colour-1": [
+      136.2,
+      137.6
+    ],
+    "eye-colour-2": [
+      137.6,
+      138.5
+    ],
+    "lip-style-1": [
+      142.5,
+      143.5
+    ],
+    "lip-colour-1": [
+      144.7,
+      145.6
+    ],
+    "lip-colour-2": [
+      145.6,
+      146.5
+    ],
+    "cheek-style-1": [
+      146.5,
+      147.5
+    ],
+    "cheek-style-2": [
+      147.5,
+      148.6
+    ],
+    "hair-colour-1": [
+      155.5,
+      157.3
+    ],
+    "hair-colour-2": [
+      157.3,
+      158.7
+    ],
+    "hair-colour-3": [
+      158.7,
+      159.5
+    ],
+    "hair-colour-4": [
+      159.5,
+      160.5
+    ],
+    "hair-colour-5": [
+      160.5,
+      162.5
+    ],
+    "rotate-left": [
+      167.5,
+      170.5
+    ],
+    "rotate-right": [
+      170.5,
+      173.2
+    ]
+  },
+  "clipStops": {
+    "drink": 239.4
+  }
+}

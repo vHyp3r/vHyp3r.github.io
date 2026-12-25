@@ -1,0 +1,410 @@
+{
+  "version": 2,
+  "id": "ea-sports-fc-27",
+  "scope": "Automatic in-game startup and existing four-minute interface window; no PS5 dashboard or football gameplay",
+  "reference": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 59.94005994005994
+  },
+  "mediaResolution": {
+    "width": 1920,
+    "height": 1080,
+    "fps": "60000/1001",
+    "processing": "Native source; original AV1/Opus video packets, lossless WebP components"
+  },
+  "sourceWindow": {
+    "fps": 29.97,
+    "startup_end_frame": 968,
+    "startup_end_seconds": 32.298965632298966,
+    "criterion": "First title frame whose native Select footer reaches at least98% of the fully rendered35s reference; branding finished and Let\u2019s Play shown.",
+    "post_startup_seconds": 240,
+    "analysis_end_seconds": 272.298965632299,
+    "source_scope": "PS5 console excluded. Existing first-launch/title window retained pending owner clarification of lobby boundary.",
+    "boundary_measurements": [
+      {
+        "frame": 955,
+        "time": 31.8651985318652,
+        "footer_opacity_ratio": 0.08502965083192483
+      },
+      {
+        "frame": 956,
+        "time": 31.898565231898566,
+        "footer_opacity_ratio": 0.08502965083192483
+      },
+      {
+        "frame": 957,
+        "time": 31.931931931931935,
+        "footer_opacity_ratio": 0.08502965083192483
+      },
+      {
+        "frame": 958,
+        "time": 31.9652986319653,
+        "footer_opacity_ratio": 0.08502965083192483
+      },
+      {
+        "frame": 959,
+        "time": 31.998665331998666,
+        "footer_opacity_ratio": 0.08502965083192483
+      },
+      {
+        "frame": 960,
+        "time": 32.032032032032035,
+        "footer_opacity_ratio": 0.08502965083192483
+      },
+      {
+        "frame": 961,
+        "time": 32.0653987320654,
+        "footer_opacity_ratio": 0.08502965083192483
+      },
+      {
+        "frame": 962,
+        "time": 32.098765432098766,
+        "footer_opacity_ratio": 0.08502965083192483
+      },
+      {
+        "frame": 963,
+        "time": 32.132132132132135,
+        "footer_opacity_ratio": 0.08502965083192483
+      },
+      {
+        "frame": 964,
+        "time": 32.1654988321655,
+        "footer_opacity_ratio": 0.08502965083192483
+      },
+      {
+        "frame": 965,
+        "time": 32.198865532198866,
+        "footer_opacity_ratio": 0.08502965083192483
+      },
+      {
+        "frame": 966,
+        "time": 32.232232232232235,
+        "footer_opacity_ratio": 0.08502965083192483
+      },
+      {
+        "frame": 967,
+        "time": 32.2655989322656,
+        "footer_opacity_ratio": 0.08502965083192483
+      },
+      {
+        "frame": 968,
+        "time": 32.298965632298966,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 969,
+        "time": 32.332332332332335,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 970,
+        "time": 32.3656990323657,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 971,
+        "time": 32.399065732399066,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 972,
+        "time": 32.432432432432435,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 973,
+        "time": 32.4657991324658,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 974,
+        "time": 32.499165832499166,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 975,
+        "time": 32.532532532532535,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 976,
+        "time": 32.5658992325659,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 977,
+        "time": 32.599265932599266,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 978,
+        "time": 32.632632632632635,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 979,
+        "time": 32.665999332666,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 980,
+        "time": 32.699366032699366,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 981,
+        "time": 32.732732732732735,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 982,
+        "time": 32.7660994327661,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 983,
+        "time": 32.799466132799466,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 984,
+        "time": 32.832832832832835,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 985,
+        "time": 32.8661995328662,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 986,
+        "time": 32.899566232899566,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 987,
+        "time": 32.932932932932935,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 988,
+        "time": 32.9662996329663,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 989,
+        "time": 32.99966633299967,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 990,
+        "time": 33.033033033033036,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 991,
+        "time": 33.0663997330664,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 992,
+        "time": 33.09976643309977,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 993,
+        "time": 33.133133133133136,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 994,
+        "time": 33.166499833166505,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 995,
+        "time": 33.19986653319987,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 996,
+        "time": 33.233233233233236,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 997,
+        "time": 33.266599933266605,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 998,
+        "time": 33.29996663329997,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 999,
+        "time": 33.333333333333336,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 1000,
+        "time": 33.366700033366705,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 1001,
+        "time": 33.40006673340007,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 1002,
+        "time": 33.433433433433436,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 1003,
+        "time": 33.466800133466805,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 1004,
+        "time": 33.50016683350017,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 1005,
+        "time": 33.533533533533536,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 1006,
+        "time": 33.566900233566905,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 1007,
+        "time": 33.60026693360027,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 1008,
+        "time": 33.633633633633636,
+        "footer_opacity_ratio": 1
+      },
+      {
+        "frame": 1009,
+        "time": 33.667000333667005,
+        "footer_opacity_ratio": 1
+      }
+    ],
+    "diagnostic_note": "Coarse boundary-search thumbnails initially sampled as far as405s while checking whether onboarding belonged to startup. Those later samples are excluded from all runtime extraction and scene implementation.",
+    "runtime_start_seconds": 3.6
+  },
+  "audio": {
+    "music": "/simulations/ea-sports-fc-27/audio/welcome-bed-native.m4a",
+    "click": "/simulations/ea-sports-fc-27/audio/menu-click-native.m4a"
+  },
+  "media": {},
+  "screens": {
+    "launch": {
+      "image": "/simulations/ea-sports-fc-27/frames/boot.webp?v=native-1080p60",
+      "controls": [],
+      "music": false,
+      "clip": "launch-native",
+      "loop": false,
+      "sourceStart": 3.6
+    },
+    "accessibility": {
+      "image": "/simulations/ea-sports-fc-27/frames/accessibility.webp?v=native-1080p60",
+      "controls": [],
+      "music": false,
+      "background": "/simulations/ea-sports-fc-27/assets/background.webp?v=native-1080p60"
+    },
+    "ea-startup": {
+      "image": "/simulations/ea-sports-fc-27/frames/accessibility.webp?v=native-1080p60",
+      "controls": [],
+      "music": false,
+      "clip": "ea-startup-native",
+      "loop": false
+    },
+    "title": {
+      "image": "/simulations/ea-sports-fc-27/frames/title.webp?v=native-1080p60",
+      "controls": [],
+      "music": false,
+      "background": "/simulations/ea-sports-fc-27/assets/background.webp?v=native-1080p60"
+    },
+    "agreement-entry": {
+      "image": "/simulations/ea-sports-fc-27/frames/title.webp?v=native-1080p60",
+      "controls": [],
+      "music": false,
+      "clip": "agreement-entry-native",
+      "loop": false
+    },
+    "agreement": {
+      "image": "/simulations/ea-sports-fc-27/frames/agreement.webp?v=native-1080p60",
+      "controls": [],
+      "music": false,
+      "background": "/simulations/ea-sports-fc-27/assets/background.webp?v=native-1080p60"
+    },
+    "country": {
+      "image": "/simulations/ea-sports-fc-27/frames/country.webp?v=native-1080p60",
+      "controls": [],
+      "music": false,
+      "background": "/simulations/ea-sports-fc-27/assets/background.webp?v=native-1080p60"
+    },
+    "league": {
+      "image": "/simulations/ea-sports-fc-27/frames/league.webp?v=native-1080p60",
+      "controls": [],
+      "music": false,
+      "background": "/simulations/ea-sports-fc-27/assets/background.webp?v=native-1080p60"
+    },
+    "club": {
+      "image": "/simulations/ea-sports-fc-27/frames/club.webp?v=native-1080p60",
+      "controls": [],
+      "music": false,
+      "background": "/simulations/ea-sports-fc-27/assets/background.webp?v=native-1080p60"
+    },
+    "club-entry": {
+      "image": "/simulations/ea-sports-fc-27/frames/club.webp?v=native-1080p60",
+      "controls": [],
+      "music": false,
+      "clip": "club-entry-native",
+      "loop": false
+    },
+    "welcome": {
+      "image": "/simulations/ea-sports-fc-27/frames/welcome.webp?v=native-1080p60",
+      "controls": [],
+      "music": true,
+      "background": "/simulations/ea-sports-fc-27/assets/background.webp?v=native-1080p60"
+    },
+    "intro": {
+      "image": "/simulations/ea-sports-fc-27/frames/welcome.webp?v=native-1080p60",
+      "controls": [],
+      "music": false,
+      "clip": "intro-native",
+      "loop": false
+    },
+    "avatar": {
+      "image": "/simulations/ea-sports-fc-27/frames/avatar.webp?v=native-1080p60",
+      "controls": [],
+      "music": false
+    },
+    "grounds-entry": {
+      "image": "/simulations/ea-sports-fc-27/frames/avatar.webp?v=native-1080p60",
+      "controls": [],
+      "music": false,
+      "clip": "grounds-entry-native",
+      "loop": false
+    },
+    "end": {
+      "image": "/simulations/ea-sports-fc-27/frames/end.webp?v=native-1080p60",
+      "controls": [],
+      "music": false
+    }
+  },
+  "logicalCoordinates": {
+    "width": 1280,
+    "height": 720
+  }
+}

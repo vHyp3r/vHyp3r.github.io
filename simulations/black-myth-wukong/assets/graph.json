@@ -1,0 +1,177 @@
+{
+  "dimensions": [
+    3840,
+    2160
+  ],
+  "fps": 60,
+  "sourceDuration": 330.013016,
+  "sourceStart": 29,
+  "setupFrames": [
+    [
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/setup-0-0.webp",
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/setup-0-1.webp",
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/setup-0-2.webp"
+    ],
+    [
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/setup-1-0.webp",
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/setup-1-1.webp",
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/setup-1-2.webp"
+    ],
+    [
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/setup-2-0.webp",
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/setup-2-1.webp",
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/setup-2-2.webp"
+    ],
+    [
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/setup-3-0.webp",
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/setup-3-1.webp",
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/setup-3-2.webp"
+    ]
+  ],
+  "graphicsModes": [
+    "Performance Mode",
+    "Balance",
+    "Quality Mode"
+  ],
+  "brightness": {
+    "34": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/brightness-34.webp",
+    "35": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/brightness-35.webp",
+    "36": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/brightness-36.webp",
+    "37": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/brightness-37.webp",
+    "38": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/brightness-38.webp",
+    "39": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/brightness-39.webp",
+    "40": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/brightness-40.webp",
+    "41": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/brightness-41.webp",
+    "42": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/brightness-42.webp",
+    "43": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/brightness-43.webp",
+    "44": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/brightness-44.webp",
+    "45": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/brightness-45.webp",
+    "46": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/brightness-46.webp",
+    "47": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/brightness-47.webp",
+    "48": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/brightness-48.webp",
+    "49": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/brightness-49.webp",
+    "50": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/brightness-50.webp"
+  },
+  "privacy": [
+    "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/source-084000.webp",
+    "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/source-085000.webp",
+    "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/source-086000.webp",
+    "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/source-087000.webp",
+    "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/source-088000.webp"
+  ],
+  "data": [
+    "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/source-089500.webp",
+    "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/source-090500.webp",
+    "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/source-091300.webp"
+  ],
+  "autosave": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/source-094500.webp",
+  "menu": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/source-128000.webp",
+  "menuEnd": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/source-135000.webp",
+  "opening": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/black-myth-wukong/frames/source-029000.webp",
+  "unsupported": [
+    "The separate main-menu Settings destination is not opened in the source.",
+    "Text and Speech show English only; Subtitles shows On only. Unrecorded language/subtitle states are not fabricated.",
+    "Only brightness 34\u201350 is shown; graphics mode selections affect saved simulation choices, not browser rendering quality.",
+    "Cinematic Skip has no recorded destination beyond the supplied video."
+  ],
+  "rows": [
+    [
+      950,
+      865,
+      1940,
+      110
+    ],
+    [
+      950,
+      993,
+      1940,
+      110
+    ],
+    [
+      950,
+      1121,
+      1940,
+      110
+    ],
+    [
+      950,
+      1249,
+      1940,
+      110
+    ]
+  ],
+  "confirm": [
+    1790,
+    1880,
+    300,
+    100
+  ],
+  "brightnessConfirm": [
+    1570,
+    1900,
+    290,
+    100
+  ],
+  "brightnessBack": [
+    2000,
+    1900,
+    310,
+    100
+  ],
+  "brightnessLess": [
+    1060,
+    1500,
+    450,
+    120
+  ],
+  "brightnessMore": [
+    2320,
+    1500,
+    480,
+    120
+  ],
+  "policyAgree": [
+    1770,
+    1920,
+    300,
+    90
+  ],
+  "dataAgree": [
+    1550,
+    1920,
+    300,
+    90
+  ],
+  "dataDisagree": [
+    1970,
+    1920,
+    320,
+    90
+  ],
+  "scrollUp": [
+    2830,
+    1470,
+    120,
+    100
+  ],
+  "scrollDown": [
+    2830,
+    1620,
+    120,
+    120
+  ],
+  "menuRows": [
+    [
+      430,
+      1320,
+      490,
+      130
+    ],
+    [
+      500,
+      1450,
+      380,
+      100
+    ]
+  ]
+}

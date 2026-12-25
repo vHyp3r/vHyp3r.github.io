@@ -1,0 +1,98 @@
+{
+  "width": 3840,
+  "height": 2160,
+  "fps": 60,
+  "duration": 330.014,
+  "video": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-6/videos/launch.mp4",
+  "gates": [
+    {
+      "frame": 4821,
+      "time": 80.35,
+      "name": "camera-1",
+      "action": "camera",
+      "label": "Switch Camera",
+      "visiblePrompt": true,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-6/frames/camera-1.webp"
+    },
+    {
+      "frame": 4913,
+      "time": 81.88333333333334,
+      "name": "camera-2",
+      "action": "camera",
+      "label": "Switch Camera",
+      "visiblePrompt": true,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-6/frames/camera-2.webp"
+    },
+    {
+      "frame": 4965,
+      "time": 82.75,
+      "name": "camera-3",
+      "action": "camera",
+      "label": "Switch Camera",
+      "visiblePrompt": false,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-6/frames/camera-3.webp"
+    },
+    {
+      "frame": 4991,
+      "time": 83.18333333333334,
+      "name": "camera-4",
+      "action": "camera",
+      "label": "Switch Camera",
+      "visiblePrompt": false,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-6/frames/camera-4.webp"
+    },
+    {
+      "frame": 5012,
+      "time": 83.53333333333333,
+      "name": "camera-5",
+      "action": "camera",
+      "label": "Switch Camera",
+      "visiblePrompt": false,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-6/frames/camera-5.webp"
+    },
+    {
+      "frame": 5080,
+      "time": 84.66666666666667,
+      "name": "brake",
+      "action": "brake",
+      "label": "Brake",
+      "visiblePrompt": true,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-6/frames/brake.webp"
+    }
+  ],
+  "cameraBox": [
+    1450,
+    1935,
+    950,
+    120
+  ],
+  "brakeBox": [
+    1620,
+    1660,
+    650,
+    150
+  ],
+  "annaBox": [
+    190,
+    1990,
+    410,
+    100
+  ],
+  "sources": {
+    "games\\Forza Horizon 6\\launch.mp4": {
+      "bytes": 875394107,
+      "sha256": "5f3a3717e43c1e96f457cea7b0a2a2e44f2e684231620434918ebbf48e40fe7c"
+    },
+    "games\\Forza Horizon 6\\lobby.jpg": {
+      "bytes": 73228,
+      "sha256": "ae09ca8dcdbec7d0253557ab5c8ff53e648a63f54172626524526fd2fec9dea4"
+    }
+  },
+  "unsupported": [
+    "No title menu, initial settings, setup screens, pause menu or in-game lobby is present. lobby.jpg is the PS5 dashboard.",
+    "Camera and Brake inputs advance recorded source actions; independent steering, vehicle physics and alternate routes are unavailable.",
+    "ANNA, map and other unrecorded destinations stay unavailable.",
+    "Full clean dashboard artwork behind recorded UI cannot be recovered: the background uses the clean car/mountain crop from the supplied image, without invented fills.",
+    "The source creator watermark is embedded in the supplied footage."
+  ]
+}

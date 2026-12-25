@@ -1,0 +1,373 @@
+{
+  "width": 3840,
+  "height": 2160,
+  "fps": 60,
+  "sources": {
+    "launch": {
+      "file": "games\\Forza Horizon 5\\launch.mp4",
+      "bytes": 552251169,
+      "sha256": "a359fe9a6e398c6bfd2176cd29934f28ffbac5597c7b54ae5f1b76c746b60213"
+    },
+    "lobby": {
+      "file": "games\\Forza Horizon 5\\lobby first 1s.mp4",
+      "bytes": 33281997,
+      "sha256": "6139759a74372c2dafcc400b91fd4dc32f891b65b3644518aff0e3359d7af9fa"
+    }
+  },
+  "setup": [
+    [
+      10.5,
+      12.5,
+      12.8,
+      13.2
+    ],
+    [
+      17,
+      20.5,
+      14.45,
+      13.8
+    ]
+  ],
+  "setupRect": [
+    1056,
+    716,
+    1750,
+    710
+  ],
+  "namesRect": [
+    200,
+    170,
+    3450,
+    1800
+  ],
+  "names": [
+    {
+      "name": "Champion",
+      "time": 24.7,
+      "page": 0,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/name-champion.webp",
+      "box": [
+        2484,
+        1168,
+        577,
+        104
+      ]
+    },
+    {
+      "name": "Cap'n",
+      "time": 30.5,
+      "page": 0,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/name-capn.webp",
+      "box": [
+        1919,
+        1064,
+        576,
+        105
+      ]
+    },
+    {
+      "name": "Bro",
+      "time": 31.5,
+      "page": 0,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/name-bro.webp",
+      "box": [
+        2485,
+        853,
+        576,
+        103
+      ]
+    },
+    {
+      "name": "Allen",
+      "time": 32.5,
+      "page": 0,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/name-allen.webp",
+      "box": [
+        2485,
+        433,
+        575,
+        100
+      ]
+    },
+    {
+      "name": "Abraham Lincoln",
+      "time": 33.5,
+      "page": 0,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/name-abraham-lincoln.webp",
+      "box": [
+        221,
+        432,
+        575,
+        101
+      ]
+    },
+    {
+      "name": "Animal",
+      "time": 34.5,
+      "page": 0,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/name-animal.webp",
+      "box": [
+        787,
+        537,
+        576,
+        105
+      ]
+    },
+    {
+      "name": "Bantasaurus Rex",
+      "time": 36.5,
+      "page": 0,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/name-bantasaurus-rex.webp",
+      "box": [
+        787,
+        642,
+        577,
+        106
+      ]
+    },
+    {
+      "name": "Brah",
+      "time": 37.5,
+      "page": 0,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/name-brah.webp",
+      "box": [
+        787,
+        853,
+        576,
+        105
+      ]
+    },
+    {
+      "name": "Campbell",
+      "time": 38.5,
+      "page": 0,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/name-campbell.webp",
+      "box": [
+        787,
+        1064,
+        577,
+        105
+      ]
+    },
+    {
+      "name": "Kangaroo",
+      "time": 47.5,
+      "page": 1,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/name-kangaroo.webp",
+      "box": [
+        787,
+        1695,
+        575,
+        101
+      ]
+    },
+    {
+      "name": "Prime Minister",
+      "time": 48.5,
+      "page": 2,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/name-prime-minister.webp",
+      "box": [
+        784,
+        1693,
+        577,
+        106
+      ]
+    },
+    {
+      "name": "Tornado",
+      "time": 49.5,
+      "page": 3,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/name-tornado.webp",
+      "box": [
+        784,
+        1693,
+        577,
+        106
+      ]
+    },
+    {
+      "name": "You",
+      "time": 51.5,
+      "page": 4,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/name-you.webp",
+      "box": [
+        787,
+        1695,
+        576,
+        103
+      ]
+    },
+    {
+      "name": "X",
+      "time": 53.5,
+      "page": 4,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/name-x.webp",
+      "box": [
+        221,
+        1695,
+        576,
+        103
+      ]
+    },
+    {
+      "name": "Wizard",
+      "time": 59.5,
+      "page": 4,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/name-wizard.webp",
+      "box": [
+        786,
+        1590,
+        577,
+        105
+      ]
+    }
+  ],
+  "confirm": 61.5,
+  "settingsTime": 14.5,
+  "jumpPrompt": 170.5,
+  "acceleratePrompt": 197.25,
+  "brakePrompt": 207.5,
+  "end": 329.9,
+  "unsupported": [
+    "The montage contains a clean PS5 dashboard at approximately 00:00.7 to 00:01.9 and one clean Video settings screen at 00:13.9 to 00:15; no other in-game lobby destination is visible.",
+    "No original recording connects the Video settings scene to the launch clip; navigation reuses recorded states without inventing a transition.",
+    "Initial Accessibility, Names tab, other settings categories, Brightness dialog and unrecorded setting values are not shown.",
+    "Nickname focus states are supported only where recorded. The full visible list is preserved; unseen outcomes are not fabricated.",
+    "Driving follows the recorded route. Alternate steering paths, camera views, rewinds, car choices and a later lobby are absent."
+  ],
+  "clips": {
+    "title": {
+      "source": "launch",
+      "start": 0,
+      "end": 7.733333,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/videos/title.mp4"
+    },
+    "title-start": {
+      "source": "launch",
+      "start": 7.733333,
+      "end": 10.25,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/videos/title-start.mp4"
+    },
+    "setup-background": {
+      "source": "launch",
+      "start": 16,
+      "end": 23.2,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/videos/setup-background.mp4"
+    },
+    "setup-names": {
+      "source": "launch",
+      "start": 23.2,
+      "end": 24.5,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/videos/setup-names.mp4"
+    },
+    "names-background": {
+      "source": "launch",
+      "start": 24.5,
+      "end": 60.9,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/videos/names-background.mp4"
+    },
+    "name-confirm": {
+      "source": "launch",
+      "start": 60.9,
+      "end": 61.5,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/videos/name-confirm.mp4"
+    },
+    "loading": {
+      "source": "launch",
+      "start": 61.9,
+      "end": 74.8,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/videos/loading.mp4"
+    },
+    "intro": {
+      "source": "launch",
+      "start": 74.8,
+      "end": 168.5,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/videos/launch-timeline.mp4"
+    },
+    "air-hold": {
+      "source": "launch",
+      "start": 168.5,
+      "end": 172.5,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/videos/launch-timeline.mp4"
+    },
+    "jump": {
+      "source": "launch",
+      "start": 172.5,
+      "end": 197.25,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/videos/launch-timeline.mp4"
+    },
+    "drive-one": {
+      "source": "launch",
+      "start": 197.25,
+      "end": 207.4,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/videos/launch-timeline.mp4"
+    },
+    "brake": {
+      "source": "launch",
+      "start": 207.4,
+      "end": 216.8,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/videos/launch-timeline.mp4"
+    },
+    "drive-two": {
+      "source": "launch",
+      "start": 216.8,
+      "end": 279,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/videos/launch-timeline.mp4"
+    },
+    "baja-cinematic": {
+      "source": "launch",
+      "start": 279,
+      "end": 308.9,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/videos/launch-timeline.mp4"
+    },
+    "drive-three": {
+      "source": "launch",
+      "start": 308.9,
+      "end": 330.014,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/videos/launch-timeline.mp4"
+    },
+    "dashboard-launch": {
+      "source": "lobby",
+      "start": 2.25,
+      "end": 3.166667,
+      "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/videos/dashboard-launch.mp4"
+    }
+  },
+  "timeline": {
+    "file": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/videos/launch-timeline.mp4",
+    "source": "launch",
+    "fps": 60
+  },
+  "posters": {
+    "0": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/source-000000.webp",
+    "7.5": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/source-007500.webp",
+    "10.25": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/source-010250.webp",
+    "17": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/source-017000.webp",
+    "23.2": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/source-023200.webp",
+    "24.5": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/source-024500.webp",
+    "60.9": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/source-060900.webp",
+    "61.5": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/source-061500.webp",
+    "170.5": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/source-170500.webp",
+    "197.25": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/source-197250.webp",
+    "207.5": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/source-207500.webp",
+    "216.8": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/source-216800.webp",
+    "279": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/source-279000.webp",
+    "308.9": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/source-308900.webp",
+    "329.9": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/source-329900.webp"
+  },
+  "setupFrames": [
+    [
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/setup-0-0.webp",
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/setup-0-1.webp",
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/setup-0-2.webp",
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/setup-0-3.webp"
+    ],
+    [
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/setup-1-0.webp",
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/setup-1-1.webp",
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/setup-1-2.webp",
+      "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/setup-1-3.webp"
+    ]
+  ],
+  "settingsFrame": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/forza-horizon-5/frames/video-settings.webp"
+}

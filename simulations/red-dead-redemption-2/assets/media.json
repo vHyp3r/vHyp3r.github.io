@@ -1,0 +1,811 @@
+{
+  "duration": 240,
+  "width": 3840,
+  "height": 2160,
+  "fps": 30,
+  "scope": [
+    0,
+    240
+  ],
+  "menuControls": [],
+  "states": [
+    {
+      "start": 0,
+      "end": 76,
+      "kind": "historical-title-cards"
+    },
+    {
+      "start": 76,
+      "end": 156,
+      "kind": "snow-cinematic"
+    },
+    {
+      "start": 156,
+      "end": 169,
+      "kind": "chapter-one-title"
+    },
+    {
+      "start": 169,
+      "end": 240,
+      "kind": "cabin-cinematic"
+    }
+  ],
+  "tracks": {
+    "video": {
+      "mime": "video/webm; codecs=\"vp9\"",
+      "init": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/assets/video-init.webm",
+      "chunks": [
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-000.webm",
+          "start": 0,
+          "end": 5.2,
+          "bytes": 1532083,
+          "sha256": "fc394545160d66f349c119c53b77ca33fdaf1ca8c5a3321d925a1dbca96357ea"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-001.webm",
+          "start": 5.2,
+          "end": 10.4,
+          "bytes": 1265364,
+          "sha256": "393b778850b1b0c7077fa2592984ec15c7e2530d85642a27a597fb9341939f17"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-002.webm",
+          "start": 10.4,
+          "end": 15.6,
+          "bytes": 530454,
+          "sha256": "6c408d87cb4ae2c69dc0f2ddfa1663ee859c256196f8732e9b56885d65490a14"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-003.webm",
+          "start": 15.6,
+          "end": 20.8,
+          "bytes": 1376663,
+          "sha256": "d105adf80c97c68c47e0c4d93a6091ba01e17cdb5caac74066c0b727b354131a"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-004.webm",
+          "start": 20.8,
+          "end": 26.0,
+          "bytes": 382175,
+          "sha256": "778afc85a4bc50a69e03d6bb61037f7590bd125eb92c1e6061f782e2ffe3f21c"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-005.webm",
+          "start": 26.0,
+          "end": 31.200000000000003,
+          "bytes": 1012810,
+          "sha256": "2b85ca91deadc1f97527c372bf52bc74f30bc727c2ee622d43b1f8ab2983c0f6"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-006.webm",
+          "start": 31.2,
+          "end": 36.4,
+          "bytes": 629008,
+          "sha256": "05a2bcbb7ad0a1c08235bf6dceaa463c3b8b5aa9f6f81f307472348c17982745"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-007.webm",
+          "start": 36.4,
+          "end": 41.6,
+          "bytes": 1155124,
+          "sha256": "87f0ef0ce6d77c9e68f849eeea0ba83582f29c34769ff2c87abf6a74dd226da0"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-008.webm",
+          "start": 41.6,
+          "end": 46.800000000000004,
+          "bytes": 1640404,
+          "sha256": "c7762c705b40469edda08d8637a6819595a4efa3a5563c87d63583c3fb05a54b"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-009.webm",
+          "start": 46.8,
+          "end": 52.0,
+          "bytes": 205619,
+          "sha256": "44fc7d3daf2157ed2f13e63cb0b7d0a5bf65ab099bfc38faa4cdc0bf2959e436"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-010.webm",
+          "start": 52.0,
+          "end": 57.2,
+          "bytes": 1717078,
+          "sha256": "6577b166df669ea8c28737ebce2401712532fc66de4be485af35a65f54e282fd"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-011.webm",
+          "start": 57.2,
+          "end": 62.4,
+          "bytes": 826096,
+          "sha256": "ed8e62348c79c5f11dea9c54211b97db047bcf91c1d3417587d7457af57f24a2"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-012.webm",
+          "start": 62.4,
+          "end": 67.6,
+          "bytes": 3158702,
+          "sha256": "1c466bea8e6b6b595cad086f6362f935fe85dbe1a328fabcfbccee01699ecc64"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-013.webm",
+          "start": 67.6,
+          "end": 72.8,
+          "bytes": 401905,
+          "sha256": "bfa87e00665e5e4a69facf403208900c9dac5cb033e005b97f2d225951029635"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-014.webm",
+          "start": 72.8,
+          "end": 78.0,
+          "bytes": 1082924,
+          "sha256": "4c6933874ad0fc6b7057925c67b33a8ff48fa216104b95ee5da72156a7f5de9c"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-015.webm",
+          "start": 78.0,
+          "end": 83.2,
+          "bytes": 1307532,
+          "sha256": "89bc7d6df58105fc1d40cf576457b94f968a343e26991b90c250113f8fd78a83"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-016.webm",
+          "start": 83.2,
+          "end": 88.4,
+          "bytes": 2367533,
+          "sha256": "f8d4a378cb108dbf68b554fe1e9403e153462f82e348b1f3246f84c60659bbba"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-017.webm",
+          "start": 88.4,
+          "end": 93.6,
+          "bytes": 3473392,
+          "sha256": "f3daf3ce1b7a699630e6f849ec9be436bd2b806fc01272a74215a1530b89c2db"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-018.webm",
+          "start": 93.6,
+          "end": 98.8,
+          "bytes": 3189277,
+          "sha256": "3c0a225702f1e4721f42e01129c38a72732499506629d9ed99174235fbcc427f"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-019.webm",
+          "start": 98.8,
+          "end": 104.0,
+          "bytes": 2909789,
+          "sha256": "8b17a17309ff6a1ccf1a0589ad1304475346efb7b6f6d11a2590bb29fba9a9c1"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-020.webm",
+          "start": 104.0,
+          "end": 109.2,
+          "bytes": 2890650,
+          "sha256": "ebd0aa6d1d10fe8b53d60b9c2605a43b14d9bb5b0171ee84a608261fe370b8d2"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-021.webm",
+          "start": 109.2,
+          "end": 114.4,
+          "bytes": 2810068,
+          "sha256": "e88e8956a34cb239d29fdd278f12e5a1652dc1a0b53848539289e689f089a9de"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-022.webm",
+          "start": 114.4,
+          "end": 119.6,
+          "bytes": 2196121,
+          "sha256": "2caf6e2a4d3863a06f004383a99edd95b7187a0f984d321601b7e693cfa92b9a"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-023.webm",
+          "start": 119.6,
+          "end": 124.8,
+          "bytes": 1774381,
+          "sha256": "7c41d87a7d277419865b5a609ede87830d4736e2c0a018738f8ea1220dcc5d47"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-024.webm",
+          "start": 124.8,
+          "end": 130.0,
+          "bytes": 3023645,
+          "sha256": "b373063dd076920a521f4e65d449d2859d491da32272b2a4db61df5de5431c94"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-025.webm",
+          "start": 130.0,
+          "end": 135.2,
+          "bytes": 2169866,
+          "sha256": "a3372f0858f84c9bb386b6a15537f0738351facf95a36c68da2454407bd9a035"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-026.webm",
+          "start": 135.2,
+          "end": 140.39999999999998,
+          "bytes": 2536067,
+          "sha256": "bbfee76b358a6656b81619a661d514517a424b05691c656a8b28de33fd0a8610"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-027.webm",
+          "start": 140.4,
+          "end": 145.6,
+          "bytes": 4260212,
+          "sha256": "899a618dad8078144e9f96696d09b459150456d99f5e02ac718b8519fdded879"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-028.webm",
+          "start": 145.6,
+          "end": 150.79999999999998,
+          "bytes": 2113511,
+          "sha256": "b595e52353e6d683938870ca9b413f13189ca78c0265de7866fb9c8744fced8d"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-029.webm",
+          "start": 150.8,
+          "end": 156.0,
+          "bytes": 43481,
+          "sha256": "3ffcba925bc39061f8adcfcb34849ce966148ce3f9ab0967a508cfc6d7f10a01"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-030.webm",
+          "start": 156.0,
+          "end": 161.2,
+          "bytes": 449901,
+          "sha256": "5b4b2d11032a2b43a4802c3fcacbda99de576a81b661e5a2365e16211b25a300"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-031.webm",
+          "start": 161.2,
+          "end": 166.39999999999998,
+          "bytes": 2776824,
+          "sha256": "b9de8afb6c9a7760efc7487e20119485021cd9152279cb7da20fa044f7487600"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-032.webm",
+          "start": 166.4,
+          "end": 171.6,
+          "bytes": 3304618,
+          "sha256": "a44ee167636e2b9e3cb81e34fa4765d31cb99d66192169ec98cf8bdd65745088"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-033.webm",
+          "start": 171.6,
+          "end": 176.79999999999998,
+          "bytes": 2599001,
+          "sha256": "bef5d1858393c42e4948733c5a3f8cb7048679fabc0e4055be114c20607d57d6"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-034.webm",
+          "start": 176.8,
+          "end": 182.0,
+          "bytes": 4652959,
+          "sha256": "a4bd399fb6b1245f5b65950c36774d68ea7029aa64c07afb264b211f64fddc1a"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-035.webm",
+          "start": 182.0,
+          "end": 187.2,
+          "bytes": 4409926,
+          "sha256": "6100087d9a0c7e1be11b54de84fc4317f0da7374a6fb852cb5620d41818163fb"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-036.webm",
+          "start": 187.2,
+          "end": 192.39999999999998,
+          "bytes": 3787184,
+          "sha256": "861a8c34d9bf3281cf8959ad0f9f7005b6c362c8a704a8502941593baa7fde75"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-037.webm",
+          "start": 192.4,
+          "end": 197.6,
+          "bytes": 3830664,
+          "sha256": "9f6fafaa3d15823dc316dd4f13ee5684663c5b706b1eb0d0ab8ff4c0e754fb80"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-038.webm",
+          "start": 197.6,
+          "end": 202.79999999999998,
+          "bytes": 3441698,
+          "sha256": "5cf3f28207213e17e7a29929f65e3af873413e2c30fcc23f0c4a343a29201cfd"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-039.webm",
+          "start": 202.8,
+          "end": 208.0,
+          "bytes": 4071323,
+          "sha256": "519bb656c6ece09b38219b486749173874df0389f6e044b79ef31cb4ff455d81"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-040.webm",
+          "start": 208.0,
+          "end": 213.2,
+          "bytes": 2632805,
+          "sha256": "257a086d24b1455b9433798fa81900297c0c82c43d1f0a8c22ea876dd9378185"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-041.webm",
+          "start": 213.2,
+          "end": 214.63299999999998,
+          "bytes": 616568,
+          "sha256": "2408c57867afb58636e552603a92152f2c8a9d7fe9ac8d1b966fcda4f6ffb092"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-042.webm",
+          "start": 214.633,
+          "end": 218.39999999999998,
+          "bytes": 2163825,
+          "sha256": "c9c1b1059e29b85cfcc32c551f9be5bc71905183412eb9e5973af6ffbd6543c3"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-043.webm",
+          "start": 218.4,
+          "end": 223.6,
+          "bytes": 3688398,
+          "sha256": "c8e80bbbc7c1a5f5892a8e3d5d762c10eb3ed649e0054a1609f546110946b0ca"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-044.webm",
+          "start": 223.6,
+          "end": 228.79999999999998,
+          "bytes": 4067499,
+          "sha256": "2ecd5c8b0d10fbf9b55624caf613555710ad617d8769d262c90597b781e9326c"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-045.webm",
+          "start": 228.8,
+          "end": 234.0,
+          "bytes": 3793139,
+          "sha256": "f61d9563e7d0d6764f7064f4cfc28947b4139f9cf373fe2758097d95309cd5f8"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-046.webm",
+          "start": 234.0,
+          "end": 239.2,
+          "bytes": 3330385,
+          "sha256": "4daca2b36ce7a7102ca0301425247490e7a1c4badd97c6c22caa52adc29df64b"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/videos/video-047.webm",
+          "start": 239.2,
+          "end": 240,
+          "bytes": 664235,
+          "sha256": "b42f7fc6086c3b6e21fd4110318f4be8fec819e6ac09d83f9ac941309c0da6d7"
+        }
+      ]
+    },
+    "audio": {
+      "mime": "audio/webm; codecs=\"opus\"",
+      "init": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/assets/audio-init.webm",
+      "chunks": [
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-000.webm",
+          "start": 0,
+          "end": 3.974,
+          "bytes": 75119,
+          "sha256": "81d8cc54273b876ff06cabaac33552545e4ee2d9902474aaf3b8bd73eaaff58e"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-001.webm",
+          "start": 3.974,
+          "end": 7.973999999999999,
+          "bytes": 76706,
+          "sha256": "c2c06fbf316428ce6ef06f30215a1a5d6023a6425b214030d2bb1fdf512208e5"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-002.webm",
+          "start": 7.974,
+          "end": 11.974,
+          "bytes": 84451,
+          "sha256": "98a2ec63166b2d44d4135009a3d549ceb3e405cd918e1e87fcb8197af953753c"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-003.webm",
+          "start": 11.974,
+          "end": 15.974,
+          "bytes": 57014,
+          "sha256": "be404a1329b4f4a4697e1608b148d9ed283d80ff94dc6f9dcb2a30ceb97d0280"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-004.webm",
+          "start": 15.974,
+          "end": 19.974,
+          "bytes": 57124,
+          "sha256": "1069e214bb6c685000cbddc2c42b0e7283b1fb4919f547dbaf757be9d28f3d24"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-005.webm",
+          "start": 19.974,
+          "end": 23.974,
+          "bytes": 79060,
+          "sha256": "cf90813a4446273bbd87d4f0fe91fe1513c29c5798b19c791243f46a6699755e"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-006.webm",
+          "start": 23.974,
+          "end": 27.974,
+          "bytes": 59690,
+          "sha256": "880965b2ab93c8c94054a216655803572d4505b432528f07916a34a281351d6c"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-007.webm",
+          "start": 27.974,
+          "end": 31.974,
+          "bytes": 56796,
+          "sha256": "62460c85baf6afa32da0a7d47c8060dcdad816423376efce85b930955b2a61f8"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-008.webm",
+          "start": 31.974,
+          "end": 35.974000000000004,
+          "bytes": 69212,
+          "sha256": "3212e2b4dfa6a417692d711f0dadab8639c80faa30fbab1263feafbdcdf817b7"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-009.webm",
+          "start": 35.974,
+          "end": 39.974000000000004,
+          "bytes": 76217,
+          "sha256": "814fcde114e7bfbf89e1e154332e2555611e9410e1e77e87b2d28954fcb98c5f"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-010.webm",
+          "start": 39.974,
+          "end": 43.974000000000004,
+          "bytes": 62516,
+          "sha256": "7554f2a295b8c1365a5860c8ddd847d2e25c8dc8a7d94aa0a5b1d1345f6d2313"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-011.webm",
+          "start": 43.974,
+          "end": 47.974000000000004,
+          "bytes": 77712,
+          "sha256": "553dd1d92bc3f86c7658a35350d677f150be3bdef5f990d20ae0bcd282a3f627"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-012.webm",
+          "start": 47.974,
+          "end": 51.974000000000004,
+          "bytes": 56963,
+          "sha256": "304989e6cead473a69916f85a9758df4bd3cbdef7f518d5c2a41d877b95b4d79"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-013.webm",
+          "start": 51.974,
+          "end": 55.974000000000004,
+          "bytes": 56951,
+          "sha256": "bc7dff693065500ebc537ddcc6f7174331a246aba58ae40375d993254b94305a"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-014.webm",
+          "start": 55.974,
+          "end": 59.974000000000004,
+          "bytes": 57412,
+          "sha256": "441d3d6d74fc5cfee87771c7f7d7291c6cd8231e1b44a1db6dc5fd50aa5e59e6"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-015.webm",
+          "start": 59.974,
+          "end": 63.974000000000004,
+          "bytes": 57449,
+          "sha256": "3b5184f968cce0aeecf22785134742b38def92a65abb5765ea89518cb1a11457"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-016.webm",
+          "start": 63.974,
+          "end": 67.97399999999999,
+          "bytes": 60829,
+          "sha256": "04803db046e356a8f5b59361a73a93d79778cb2ec8ac5d5a6aeb4aa6340532c7"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-017.webm",
+          "start": 67.974,
+          "end": 71.97399999999999,
+          "bytes": 58647,
+          "sha256": "fc80d6465b995b7137ffa18e9710ae8c2c1f68a14047ce472cc43a7adbe00a9b"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-018.webm",
+          "start": 71.974,
+          "end": 75.97399999999999,
+          "bytes": 60978,
+          "sha256": "1b80b6e3b6886e89d2fc7b1b980123673711a436cee44f08291805e8909cf0e3"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-019.webm",
+          "start": 75.974,
+          "end": 79.97399999999999,
+          "bytes": 58878,
+          "sha256": "3f2ab8db251cf66139cc2425a4c21de9941caa6a3ce18862683f74492484a06f"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-020.webm",
+          "start": 79.974,
+          "end": 83.97399999999999,
+          "bytes": 59241,
+          "sha256": "1915de370560d9d01caac67d6d768cb021f0abe674d65d9844884565484fc054"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-021.webm",
+          "start": 83.974,
+          "end": 87.97399999999999,
+          "bytes": 60079,
+          "sha256": "5522b442810214a162a63b217e52d5f941baad4ac1afaba6d77c0e2f47be49de"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-022.webm",
+          "start": 87.974,
+          "end": 91.97399999999999,
+          "bytes": 59759,
+          "sha256": "07ba6e757c51c020f1cc1eca8492cbb10eab513c6f9f79e727869a15920553f9"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-023.webm",
+          "start": 91.974,
+          "end": 95.97399999999999,
+          "bytes": 60728,
+          "sha256": "8410b3720292efb91662edba5908aeb2690af66b16dc0067da8d90229cee96f6"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-024.webm",
+          "start": 95.974,
+          "end": 99.97399999999999,
+          "bytes": 61612,
+          "sha256": "7164f8c8d83eb5a1331453d86d582b5492f57cac12fdc840476da6257f18542b"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-025.webm",
+          "start": 99.974,
+          "end": 103.97399999999999,
+          "bytes": 59512,
+          "sha256": "b161662815b05eecf11f50a9f91ba7afd0924893d1c53d6bdc79f6fb8ac1729d"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-026.webm",
+          "start": 103.974,
+          "end": 107.97399999999999,
+          "bytes": 64202,
+          "sha256": "f1c59ea5b9c5fbd4679c3c64c85c1e7f144540fe4f339357a7090466f29437ab"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-027.webm",
+          "start": 107.974,
+          "end": 111.97399999999999,
+          "bytes": 59725,
+          "sha256": "f5e5880956919a82d0e068b75163ea347079c390609e549b1c7c957212efee65"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-028.webm",
+          "start": 111.974,
+          "end": 115.97399999999999,
+          "bytes": 64645,
+          "sha256": "1a361c95d78a7069bdfa225747dd76541c111eb144bd488ae6dda476793ea7f5"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-029.webm",
+          "start": 115.974,
+          "end": 119.97399999999999,
+          "bytes": 60070,
+          "sha256": "f66c081a372b88dd69aa3021c38e770c04c9ef52872c6920d74cbcd4363efdd8"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-030.webm",
+          "start": 119.974,
+          "end": 123.97399999999999,
+          "bytes": 61944,
+          "sha256": "909bf5f54a526b84a1f959cde4d6981bb40293c91fb525427131017ffeeee902"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-031.webm",
+          "start": 123.974,
+          "end": 127.97399999999999,
+          "bytes": 60525,
+          "sha256": "dbc226a321d99629b77b93224f57bcfdf9f06c114797ac529381e652c4880184"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-032.webm",
+          "start": 127.974,
+          "end": 131.97400000000002,
+          "bytes": 60116,
+          "sha256": "40289c6481573f27b2a8c4b72405f716f819a503bf45a065d6bf1809ec3e4f29"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-033.webm",
+          "start": 131.974,
+          "end": 135.97400000000002,
+          "bytes": 58964,
+          "sha256": "2ea1b844e1e48a179453dfbecfdad18c8d7bde981d0d14d934ada718a3eb0710"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-034.webm",
+          "start": 135.974,
+          "end": 139.97400000000002,
+          "bytes": 59452,
+          "sha256": "7f08285162784d08dda74fe83ea5db08140e1ef334358b75adab87087632c4c8"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-035.webm",
+          "start": 139.974,
+          "end": 143.97400000000002,
+          "bytes": 59715,
+          "sha256": "04308895f612e257b73f83b4ece1fd0ff86af0d1408a42a637e4b3c7b48257a5"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-036.webm",
+          "start": 143.974,
+          "end": 147.97400000000002,
+          "bytes": 53796,
+          "sha256": "12f35b7822e2e95e580d98230c11d90b1f857d3f9a55d16e9eade1589df89cea"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-037.webm",
+          "start": 147.974,
+          "end": 151.97400000000002,
+          "bytes": 48149,
+          "sha256": "f0e01d945848618b6d5fefb2461e1323ac406122f4b5d02407f1aa759b9be031"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-038.webm",
+          "start": 151.974,
+          "end": 155.97400000000002,
+          "bytes": 58530,
+          "sha256": "04a008e58e0999e8a3458eda6df6659dbe0e3bea2f2d68eb0877e71b74221035"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-039.webm",
+          "start": 155.974,
+          "end": 159.97400000000002,
+          "bytes": 60164,
+          "sha256": "156af645814a5d279c183d143d2cf78b112499205ba0740a23b44e6e582d8094"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-040.webm",
+          "start": 159.974,
+          "end": 163.97400000000002,
+          "bytes": 60929,
+          "sha256": "1985261dd7a479c22b91c03bcbfc27fdae250efdcac66355128c5d1953dcda0b"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-041.webm",
+          "start": 163.974,
+          "end": 167.97400000000002,
+          "bytes": 61735,
+          "sha256": "90e87113b03364e21538660671acdba197a15d941c83299c76651d28a29f7e0e"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-042.webm",
+          "start": 167.974,
+          "end": 171.97400000000002,
+          "bytes": 62793,
+          "sha256": "dc1ae758a715b56c813ff2be0bb6a0c2d30afdaaba786c69474cd9d05d2cb686"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-043.webm",
+          "start": 171.974,
+          "end": 175.97400000000002,
+          "bytes": 60457,
+          "sha256": "27a1e9fd29fa686516be7d9a8ef4355778f812f039a56343bf73bcd1d6b5e851"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-044.webm",
+          "start": 175.974,
+          "end": 179.97400000000002,
+          "bytes": 59424,
+          "sha256": "9613f40b84aed2065b39a5aa2406f1284a1ab7a3880ef5a44dbe9afa3ab29342"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-045.webm",
+          "start": 179.974,
+          "end": 183.97400000000002,
+          "bytes": 58424,
+          "sha256": "e5d163e32a4b22877f5ecc00ea90cc9b22b1c8b3509ce176c969a173b4520644"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-046.webm",
+          "start": 183.974,
+          "end": 187.97400000000002,
+          "bytes": 61825,
+          "sha256": "f49de76cf2f6451b48dac193e847b7eb9f81a0c1583fedc67416a608417e51d8"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-047.webm",
+          "start": 187.974,
+          "end": 191.97400000000002,
+          "bytes": 59430,
+          "sha256": "f2263efbf9fdbfa43672d71e3705a2d4e967c8213c8ae434fb9e0a18a67d0bb1"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-048.webm",
+          "start": 191.974,
+          "end": 195.97400000000002,
+          "bytes": 56667,
+          "sha256": "e06167dae8048382df6c070b857075d5d1f0d5e96d7565b2659fc8599975d0f5"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-049.webm",
+          "start": 195.974,
+          "end": 199.97400000000002,
+          "bytes": 62388,
+          "sha256": "25911c57a95372cf8510161f61a7f8304a3d9b739ecaa3245c4f90c9b503c284"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-050.webm",
+          "start": 199.974,
+          "end": 203.97400000000002,
+          "bytes": 58072,
+          "sha256": "b5644ebabb25250f941cef28fb2652ff73706c758afd4fe4bc7f032103134a0f"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-051.webm",
+          "start": 203.974,
+          "end": 207.97400000000002,
+          "bytes": 58649,
+          "sha256": "812743fa6a0af9c0ee0c4d0765e74c3eccadd14389ecb36d589360ac7e846ac1"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-052.webm",
+          "start": 207.974,
+          "end": 211.97400000000002,
+          "bytes": 58050,
+          "sha256": "cbf74d26f8a4ef1a4ee29102d7e507dcc5aa5158e863d025d3ce3449ea5a5128"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-053.webm",
+          "start": 211.974,
+          "end": 215.97400000000002,
+          "bytes": 63110,
+          "sha256": "c05c4affc329cebccdf417ef60cf8cb2945fa6a36b59dddab954ddfec90cdc7c"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-054.webm",
+          "start": 215.974,
+          "end": 219.97400000000002,
+          "bytes": 60204,
+          "sha256": "a61fbff61005b370c66d4d8207b000b1f0c08997dbf3755db861c274b3330a6c"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-055.webm",
+          "start": 219.974,
+          "end": 223.97400000000002,
+          "bytes": 60546,
+          "sha256": "338f561b2a0cea5879987d394fe1e4cfc4f331e3c481b22672eabc3b232e4d07"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-056.webm",
+          "start": 223.974,
+          "end": 227.97400000000002,
+          "bytes": 56949,
+          "sha256": "2d9aaad2712d42097b48e827a1b13ca1d15f28df095a7efbde871bc89a39ee8b"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-057.webm",
+          "start": 227.974,
+          "end": 231.97400000000002,
+          "bytes": 58147,
+          "sha256": "d8c8d515e499bfd5e8b9aab1173e3c1cac9ec681f875c82b6e6f17fed1a55f2c"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-058.webm",
+          "start": 231.974,
+          "end": 235.97400000000002,
+          "bytes": 58281,
+          "sha256": "8c2618a71bf8b41a136e3ca8d5f37dad8d699a2c4b6ae464f7f1802be4ebf501"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-059.webm",
+          "start": 235.974,
+          "end": 239.97400000000002,
+          "bytes": 57606,
+          "sha256": "6b120b88028caaf933ba5009bb67b397b91e9616f238621758efa0c68b1a52e4"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/red-dead-redemption-2/audio/audio-060.webm",
+          "start": 239.974,
+          "end": 240,
+          "bytes": 588,
+          "sha256": "e66d4a438b8ff0208327513d40562db6eec72c53cec70f4027c36e5dca87b50e"
+        }
+      ]
+    }
+  },
+  "cacheRevision": "11e557c7e010d284"
+}

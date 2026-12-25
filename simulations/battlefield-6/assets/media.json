@@ -1,0 +1,1176 @@
+{
+  "duration": 237.014,
+  "width": 3840,
+  "height": 2160,
+  "fps": "60000/1001",
+  "scope": "launch.mp4 from 00:03 to its original end",
+  "tracks": {
+    "video": {
+      "mime": "video/webm; codecs=\"av01.0.13M.08\"",
+      "init": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/assets/trim-video-init.webm",
+      "chunks": [
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/trim-head-000.webm",
+          "start": 0.003,
+          "end": 2.573,
+          "timestampOffset": -3,
+          "bytes": 9871601,
+          "sha256": "d1b5a20b3f32800856de94715975cf4314b6a4e843617bb50509405f07f55614"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-002.webm",
+          "start": 2.572,
+          "end": 2.839,
+          "bytes": 358866,
+          "sha256": "21ab72c2e45ac191a38c2e0c45bb67ee44344774d7698e0c49bb56aa3d7b4598"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-003.webm",
+          "start": 2.839,
+          "end": 2.94,
+          "bytes": 552431,
+          "sha256": "25a46a73026fd93fd709fc207571233043ef93594bd392c96ba6a0192e84890a"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-004.webm",
+          "start": 2.939,
+          "end": 3.106,
+          "bytes": 259215,
+          "sha256": "198feba6b52bd1ed1f18a837374f70b5ee265616499e078903d415402e96f36d"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-005.webm",
+          "start": 3.106,
+          "end": 9.947,
+          "bytes": 1924887,
+          "sha256": "a4585d3626457dbef7e32f016bbd6953f0c053981d6ed91b8f28ab3e16ea78f6"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-006.webm",
+          "start": 9.946,
+          "end": 15.586,
+          "bytes": 1775967,
+          "sha256": "2593aaa515e0ae22e22fd2467297f99a0467fa4fd8f9f8b66e4115a454a78b89"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-007.webm",
+          "start": 15.585,
+          "end": 20.991,
+          "bytes": 1528285,
+          "sha256": "e23bc10028a2af3a95c72d219b559b951013e013d2aad91e0a9088991da0625f"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-008.webm",
+          "start": 20.991,
+          "end": 21.124,
+          "bytes": 54054,
+          "sha256": "39ea03424414b6c8088b3eade2309ceba8aaa22a353913558d4509229e3fbaa4"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-009.webm",
+          "start": 21.124,
+          "end": 23.493,
+          "bytes": 3549870,
+          "sha256": "5c206dd09caa100c399730c5779888f44e602f784ca9b087ebd7ec7f3242db73"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-010.webm",
+          "start": 23.493,
+          "end": 23.66,
+          "bytes": 146072,
+          "sha256": "0bef290f423703db5fe272af229e02411b4d77624bc882395d65679b250f442a"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-011.webm",
+          "start": 23.66,
+          "end": 26.964,
+          "bytes": 3777950,
+          "sha256": "2bafb3a0cd86672cef5a306438fc858845c7f8b8bd48591cce94115e8410b44a"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-012.webm",
+          "start": 26.963,
+          "end": 32.97,
+          "bytes": 8350387,
+          "sha256": "c4b8d73774f6c3728dafa593c9fbdf6d6d04889ab088755fc961ac6781ff44b3"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-013.webm",
+          "start": 32.969,
+          "end": 33.904,
+          "bytes": 1231183,
+          "sha256": "cd32a8f5152f7033cdac7e7198b9642e0397159313b2826b7cc08903e3072ca9"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-014.webm",
+          "start": 33.904,
+          "end": 33.937,
+          "bytes": 80103,
+          "sha256": "799a97b678f62e83319dc09885b7b69167e0c2020798eaea126a1a4732611e9f"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-015.webm",
+          "start": 33.937,
+          "end": 34.004,
+          "bytes": 67943,
+          "sha256": "1ef23edbd533b816f45b590087027562133f717317376fed777b50afd3fdecc3"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-016.webm",
+          "start": 34.004,
+          "end": 34.071,
+          "bytes": 78058,
+          "sha256": "97c01331298ea61d6cb83a466f784a9b928a3f3683e29a6666652a967c8ab5c9"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-017.webm",
+          "start": 34.07,
+          "end": 34.104,
+          "bytes": 78968,
+          "sha256": "4ea8bfe1197795cf5acb532ab327bf072bf601b0d6dc827fd1512fb92c210a13"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-018.webm",
+          "start": 34.104,
+          "end": 34.137,
+          "bytes": 64634,
+          "sha256": "2b65b16f22c1b05d34e0047760ebe45be0e2fc1d23f7367e3e3c1fd70b3ced1f"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-019.webm",
+          "start": 34.137,
+          "end": 34.171,
+          "bytes": 84761,
+          "sha256": "7ea579efe1d7723ebc5f983aec487733c4b8915bda580f23d5cd0614b20c827c"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-020.webm",
+          "start": 34.17,
+          "end": 34.271,
+          "bytes": 253244,
+          "sha256": "7ec605d620aac9d950f3f8c99dc718d7c5c9d48a0503e430bbb489b14d353d3a"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-021.webm",
+          "start": 34.271,
+          "end": 34.338,
+          "bytes": 189211,
+          "sha256": "153a4ea3d334acb574363ef6d72749966b35330ce09333c1f76c8cc832a29c59"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-022.webm",
+          "start": 34.337,
+          "end": 34.471,
+          "bytes": 324946,
+          "sha256": "925b1add9080afd7a5b47ac81d53bbf60ca3428b696fc994b8aaf1d7fad4e685"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-023.webm",
+          "start": 34.471,
+          "end": 36.34,
+          "bytes": 3688242,
+          "sha256": "30c5ca2d04c630a4a4eb73fd30d7fad6a086b9816d076394a49db1defee0c051"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-024.webm",
+          "start": 36.339,
+          "end": 36.607,
+          "bytes": 313266,
+          "sha256": "691bcc12f94f88067515d2b60888515eb3f9662e968210f0a9a1bc6b757cee14"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-025.webm",
+          "start": 36.606,
+          "end": 36.94,
+          "bytes": 294408,
+          "sha256": "f2e15b2f8bd01e8b3ed85500655016374a033fddf00e561f353914ee0d69bede"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-026.webm",
+          "start": 36.94,
+          "end": 37.274,
+          "bytes": 590943,
+          "sha256": "d83296e01ad1f7e0a6b2aa026cd1bbc0e1a6bfa4f49deff5d1201970289bd4db"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-027.webm",
+          "start": 37.274,
+          "end": 37.441,
+          "bytes": 429241,
+          "sha256": "aa8c538a6749b884d5c304f11c0b34cafbcdae4bcea3fcd0939b60f66ed1417f"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-028.webm",
+          "start": 37.44,
+          "end": 37.941,
+          "bytes": 1143537,
+          "sha256": "7a2c1ec14ae50f4d3507c0db5b3677b5750abfad73fac8f63ff6f2036060891c"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-029.webm",
+          "start": 37.941,
+          "end": 38.091,
+          "bytes": 284548,
+          "sha256": "158c31e6d6b13b5ba384bedd75060642f7f1d74e6fdf3401558609f0b2f2bf05"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-030.webm",
+          "start": 38.091,
+          "end": 38.258,
+          "bytes": 350370,
+          "sha256": "c712c8a3c791d396412a807510bbe685bc508e59e32e8c36a8697a9acb0dcf10"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-031.webm",
+          "start": 38.258,
+          "end": 38.425,
+          "bytes": 325524,
+          "sha256": "2f0a311a98bedafb52644711ea4f2f7495f08a7ad9cb15d9215b17cf4b5d1701"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-032.webm",
+          "start": 38.425,
+          "end": 39.293,
+          "bytes": 1596947,
+          "sha256": "bbba5fa05418dc5cdda1aea68d75890a90653f94f13faf2a3cfaeee673833df9"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-033.webm",
+          "start": 39.292,
+          "end": 39.91,
+          "bytes": 919130,
+          "sha256": "744239a1ddf346951dd9d04d7adb84cfc0be698c05aa3de55027444e80ec8425"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-034.webm",
+          "start": 39.91,
+          "end": 40.227,
+          "bytes": 719803,
+          "sha256": "f5bac192a0a028ac574f981e432acc0bafabeed388a4315c62d6b6d2f6c72bc3"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-035.webm",
+          "start": 40.227,
+          "end": 40.894,
+          "bytes": 1267807,
+          "sha256": "7ecae265ec3c0e73f8402ad042942fa631ff1989e0a2f3264bb5b0ea2c7958e5"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-036.webm",
+          "start": 40.894,
+          "end": 40.928,
+          "bytes": 121514,
+          "sha256": "b8b9a73ee7bc8703c02ad7c843f8e313137e4704d061c6187a677b435ca3cede"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-037.webm",
+          "start": 40.927,
+          "end": 42.229,
+          "bytes": 1719393,
+          "sha256": "41aabb6b7dff68bc79dfbd428155a8f275e6821c5bd053d1c292d8580609c7d1"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-038.webm",
+          "start": 42.229,
+          "end": 42.362,
+          "bytes": 137408,
+          "sha256": "61b9a946ebf243d797a46a31104c2a5122e87af40e6fb55e02e371735409a9c0"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-039.webm",
+          "start": 42.362,
+          "end": 42.396,
+          "bytes": 51815,
+          "sha256": "287149baf81d3eb48e304f0228eafe09336e3f211122b6e62b669614f59bdfd1"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-040.webm",
+          "start": 42.395,
+          "end": 42.429,
+          "bytes": 83892,
+          "sha256": "8f89f1d690e88919f24beaad8ba84cdeea45a857b6096f8de81edfdce9b5e402"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-041.webm",
+          "start": 42.429,
+          "end": 42.496,
+          "bytes": 140514,
+          "sha256": "05d4b92d12fec90e2cbce1132585566cb35b6f9092f14c78d30a4e7f0c177414"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-042.webm",
+          "start": 42.495,
+          "end": 42.596,
+          "bytes": 186357,
+          "sha256": "c45d14b801ae3cb315d78e9b0352787019db1a8035bc3b03eddd822d353bea3a"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-043.webm",
+          "start": 42.596,
+          "end": 42.629,
+          "bytes": 71313,
+          "sha256": "b2e52518b5368f9259579af4112c5805448864e4fad978d81a75204682d9aa8e"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-044.webm",
+          "start": 42.629,
+          "end": 42.829,
+          "bytes": 325134,
+          "sha256": "5d9268b38afd79b60f57a8c4b1b7a6dda722b577645768a993fa52b896f60256"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-045.webm",
+          "start": 42.829,
+          "end": 42.98,
+          "bytes": 188531,
+          "sha256": "31489634cf9497e026e504fa503d755e3e2d82bf234232868db69e2715f5adea"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-046.webm",
+          "start": 42.979,
+          "end": 42.996,
+          "bytes": 213100,
+          "sha256": "d855b4a5c256f61a010a07b440c765df79cd1b2a3ace0ec65d98f466bb9548d0"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-047.webm",
+          "start": 42.996,
+          "end": 43.03,
+          "bytes": 40166,
+          "sha256": "48cf54b88e4932e88a4c9a42e8000bc8b2a8ad5d233dd8231f8207819e756cc0"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-048.webm",
+          "start": 43.029,
+          "end": 43.096,
+          "bytes": 74594,
+          "sha256": "d96d98d6839ca01ae1bedf0965943b77cced586213a702957a8bcc5e79a0c675"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-049.webm",
+          "start": 43.096,
+          "end": 43.297,
+          "bytes": 189781,
+          "sha256": "65aa8e89c9bbf83829641476b01a88a8eded07c8e41e72347350195c5e211e61"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-050.webm",
+          "start": 43.296,
+          "end": 43.33,
+          "bytes": 48522,
+          "sha256": "13f9051099dfdcf01a66da458b3fca0181a814f3632641bf0895e1144f2492d4"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-051.webm",
+          "start": 43.33,
+          "end": 43.597,
+          "bytes": 401861,
+          "sha256": "d9db84b1457450515c6bd360d1968d4d2155374ca600080421265d1a99f118d7"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-052.webm",
+          "start": 43.597,
+          "end": 43.764,
+          "bytes": 418273,
+          "sha256": "274c4dc294457cfe22463cd3d342c38f3d5f36a5e6b7da43d2736e5b6f268710"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-053.webm",
+          "start": 43.763,
+          "end": 43.83,
+          "bytes": 184244,
+          "sha256": "803a182a16a968901345edf2c32674f0ddecbf2ca906bf6f4ce2c9de005b6f1f"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-054.webm",
+          "start": 43.83,
+          "end": 43.997,
+          "bytes": 188991,
+          "sha256": "1a7e8679a0f6b46985acc4807ae13bbaf22fe0aa1e31f0683e91c39194395ba5"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-055.webm",
+          "start": 43.997,
+          "end": 44.031,
+          "bytes": 11822,
+          "sha256": "34eda662399450cd2d3681190293446d0165993534499e598457984edb421022"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-056.webm",
+          "start": 44.03,
+          "end": 46.283,
+          "bytes": 4073045,
+          "sha256": "17b20d59f3578f9a72d2fd8af3c510d30924eb4d5a3c6a57bafecc73c062144a"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-057.webm",
+          "start": 46.283,
+          "end": 46.967,
+          "bytes": 1363322,
+          "sha256": "649e6e9553afbc3c8d4bed67ef0f0648f00af2557409ac242b1daab6ceded37c"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-058.webm",
+          "start": 46.967,
+          "end": 47.0,
+          "bytes": 49474,
+          "sha256": "c5e406148b8d5a37588f558f7ee06f32e2dbdefea37dc098b5a281b0e26ade5f"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-059.webm",
+          "start": 47.0,
+          "end": 47.034,
+          "bytes": 59096,
+          "sha256": "8351e6adf49693bcc90e8ffdf3f6a835aa5c47e56045f9f31da9df6395b084db"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-060.webm",
+          "start": 47.033,
+          "end": 47.067,
+          "bytes": 64727,
+          "sha256": "19715ebc3005b1236c564d8a06067f9a84421e3d0dd465671807761ceeaf297d"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-061.webm",
+          "start": 47.067,
+          "end": 49.319,
+          "bytes": 3662603,
+          "sha256": "1b0477a7d78d23e86f5734c2342834e5197fc34f593f10d5e5ad75a24c925019"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-062.webm",
+          "start": 49.319,
+          "end": 50.604,
+          "bytes": 2389883,
+          "sha256": "592180cb5efd5857408c7d9a7933cbed51d69584e7778708bdad064e89b2c33c"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-063.webm",
+          "start": 50.604,
+          "end": 54.424,
+          "bytes": 2271894,
+          "sha256": "3fa7f1b78bca1d92f17dab9f186d4d44d86a381338ac5f398de4d4e944a950d8"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-064.webm",
+          "start": 54.424,
+          "end": 54.441,
+          "bytes": 128927,
+          "sha256": "646f693a2399271c171112386b34674e04a443acc4fefd769313be0c32be7c85"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-065.webm",
+          "start": 54.441,
+          "end": 54.474,
+          "bytes": 42999,
+          "sha256": "7686fcf18deafebff21fc3da7fd90181d81464ab832a05710355659c4468657e"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-066.webm",
+          "start": 54.474,
+          "end": 57.561,
+          "bytes": 4122525,
+          "sha256": "c96457b86e88019e8e493a17f3a6571ea500019b2c174f147264d07136260051"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-067.webm",
+          "start": 57.561,
+          "end": 64.134,
+          "bytes": 6000183,
+          "sha256": "564c1e90c7de2847c38515833227c22950c468dcd8919025e5c82266f231c0f6"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-068.webm",
+          "start": 64.134,
+          "end": 71.141,
+          "bytes": 10221147,
+          "sha256": "af3826f3f834a10ce0467b31b609c5db6afd3f1ca84fd290aabc772688f456d5"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-069.webm",
+          "start": 71.141,
+          "end": 77.147,
+          "bytes": 9828558,
+          "sha256": "44d58816c90b12adbd6bc2ff542964ce0728ea0b30ce5169227310553ffc99b5"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-070.webm",
+          "start": 77.147,
+          "end": 83.887,
+          "bytes": 9801385,
+          "sha256": "b01bb25b476ad2846efe232828e92d1f3d2bddee43c7ca44f475b186a11a3818"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-071.webm",
+          "start": 83.887,
+          "end": 89.159,
+          "bytes": 7244727,
+          "sha256": "4e11dc0e88380eef187da7a63fdeb6b3707b3c1a11a29969560e5b90cc235ebb"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-072.webm",
+          "start": 89.159,
+          "end": 93.397,
+          "bytes": 6916022,
+          "sha256": "65d62e26e07606573df580b4f34deb2215828b69667e545eb3578c46f4ccddef"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-073.webm",
+          "start": 93.396,
+          "end": 99.169,
+          "bytes": 9629095,
+          "sha256": "4e9696cebf3a87c48a1d37075a605dabbec6781e3d74562de336e6ab54a8dd73"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-074.webm",
+          "start": 99.169,
+          "end": 103.907,
+          "bytes": 7930767,
+          "sha256": "b55d72cd6cca548298124074ddd424ad3766809490d4e9dd122d39e4247906e8"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-075.webm",
+          "start": 103.907,
+          "end": 110.18,
+          "bytes": 9850687,
+          "sha256": "953ffadf6df7b6c45e3eda0e235faa1a86a87690b186b4840f68f0d4c425e9dd"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-076.webm",
+          "start": 110.18,
+          "end": 116.92,
+          "bytes": 10347481,
+          "sha256": "5ad286152d7d043f91beb8c21ea57d7c7934eeff29f32802d57e97954092bc3f"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-077.webm",
+          "start": 116.92,
+          "end": 123.293,
+          "bytes": 10490570,
+          "sha256": "595fef3b439eab693c3888823c3034ba11c1818e6ee3975af7d415a08b5a34ff"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-078.webm",
+          "start": 123.293,
+          "end": 126.93,
+          "bytes": 6188224,
+          "sha256": "77ef6e15254478d9bcd44df6170e7b95200945084f5a91d04de6e6ee4bec1828"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-079.webm",
+          "start": 126.93,
+          "end": 131.935,
+          "bytes": 8227336,
+          "sha256": "113c1c8d3308e16631b68a954c9d87d24284c06856bb9e954f6180df78a726e7"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-080.webm",
+          "start": 131.935,
+          "end": 133.987,
+          "bytes": 2282138,
+          "sha256": "d44e5aa72fbdd5eef2ac63c04f50e3d3c0f177869c0a00b586874f0ab6edcd8c"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-081.webm",
+          "start": 133.987,
+          "end": 138.709,
+          "bytes": 9118762,
+          "sha256": "38bc04161f447791cd1f2ce2882770e51d59d62569755e6dcc3b238c5ca5c744"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-082.webm",
+          "start": 138.708,
+          "end": 143.246,
+          "bytes": 7605915,
+          "sha256": "d6c2976c05929408c93235efbb4349fe105ce191af84e09136a9a35c8251411d"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-083.webm",
+          "start": 143.246,
+          "end": 150.22,
+          "bytes": 11707416,
+          "sha256": "b776ac40a27fbbf1973ddf2adc8fb1accde3426a9ac2bb29b991536437371eed"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-084.webm",
+          "start": 150.22,
+          "end": 157.227,
+          "bytes": 11773181,
+          "sha256": "70f7b8a546b9ccf0a37555a3ce07f56b4071dc2d2b6b00b66718ff0512fdd7f2"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-085.webm",
+          "start": 157.227,
+          "end": 161.231,
+          "bytes": 6702276,
+          "sha256": "e702c404b9d7a7c4568db7535fb88752bafdd7dd803393a180c431c6664c76f7"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-086.webm",
+          "start": 161.231,
+          "end": 166.536,
+          "bytes": 8839417,
+          "sha256": "ac381c5081b60bb72b735433b02af45e021011a65aa6f91772de7ed848bfeb6b"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-087.webm",
+          "start": 166.536,
+          "end": 169.439,
+          "bytes": 4732829,
+          "sha256": "675b4aa254f250c4dcb62898c46f9940695c1e460a15abebb39da847a7726706"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-088.webm",
+          "start": 169.439,
+          "end": 170.107,
+          "bytes": 1287866,
+          "sha256": "586afac819ec90edf1dedb8e2d6195b6bcf1c1f5add7bfaa8f02ac17eefba85e"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-089.webm",
+          "start": 170.106,
+          "end": 174.544,
+          "bytes": 7412814,
+          "sha256": "872945f5bfa7f588a11f1013f16ba924d04a595b62e5d9cb0f516030f01aabe8"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-090.webm",
+          "start": 174.544,
+          "end": 180.55,
+          "bytes": 10133491,
+          "sha256": "e77ecab6642f2e6115139eb8dfc55695a217ba8fea12aa8b9c16baf13065f6b3"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-091.webm",
+          "start": 180.55,
+          "end": 187.491,
+          "bytes": 11625534,
+          "sha256": "130c85d8660a9979856e0ac7ef94799cfd26e3a7ea72e3593cf7ce9e84496570"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-092.webm",
+          "start": 187.49,
+          "end": 194.498,
+          "bytes": 11504453,
+          "sha256": "f88a88ee2b45b55cdc724b6eb3ce546d33427da221d6da28aa50d3e1c2e3c42b"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-093.webm",
+          "start": 194.497,
+          "end": 197.601,
+          "bytes": 5530888,
+          "sha256": "fdd84f06230e1b2f468985a3bdf349782a0e0fbb18b98d902efa209768e18228"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-094.webm",
+          "start": 197.6,
+          "end": 201.872,
+          "bytes": 7488161,
+          "sha256": "316a7bcbdc48e3601eb3256758e79b07efb4cff9dbda62baf0b2cfe497083e95"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-095.webm",
+          "start": 201.871,
+          "end": 206.076,
+          "bytes": 7029780,
+          "sha256": "fb7c7e10b814bae136bf9a4c8096aef94834fbf3d263e974714cdea62a989716"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-096.webm",
+          "start": 206.076,
+          "end": 210.781,
+          "bytes": 7896688,
+          "sha256": "0499aee654fb7bba0c4249fc83dc749b08829142857f5173dd101b0cb0d63f30"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-097.webm",
+          "start": 210.78,
+          "end": 216.92,
+          "bytes": 10307965,
+          "sha256": "85346aa43d4a63a6e67fcbeacb36e01ce6fae6195b0982a806d025272dee625c"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-098.webm",
+          "start": 216.92,
+          "end": 222.509,
+          "bytes": 8968621,
+          "sha256": "7a6a2293b55f192b6a783b745ff735699782c661947fa3a9bec60fb7af1ccd15"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-099.webm",
+          "start": 222.509,
+          "end": 223.11,
+          "bytes": 1379228,
+          "sha256": "cccaebdb517a3e47c10553e86fc22f1c036dad5c9bf6616bfabd0d03d98ee525"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-100.webm",
+          "start": 223.109,
+          "end": 223.693,
+          "bytes": 1033303,
+          "sha256": "102955000ee77761759fc153f0d799fb5ae428040f16e6c002e985046b28f0e0"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-101.webm",
+          "start": 223.693,
+          "end": 228.298,
+          "bytes": 7733509,
+          "sha256": "0a1db99f2afe300d01a665198cb3a3041707b4a859e73f2b8e667d5bc89ad202"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-102.webm",
+          "start": 228.298,
+          "end": 232.068,
+          "bytes": 6320515,
+          "sha256": "41173ec5dba28e99859d95fb0cebd8b7c4fbaf0751e5f0563fd85efe7490b17d"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/videos/video-103.webm",
+          "start": 232.068,
+          "end": 237.007,
+          "bytes": 8678881,
+          "sha256": "86262c45cf5ec475af0bb4bb6407c79951afa46bd6bf3e78cd3973895bb9e689"
+        }
+      ],
+      "timestampOffset": -3
+    },
+    "audio": {
+      "mime": "audio/webm; codecs=\"opus\"",
+      "init": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/assets/trim-audio-init.webm",
+      "chunks": [
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/trim-head-000.webm",
+          "start": 0.014,
+          "end": 0.974,
+          "timestampOffset": 0,
+          "bytes": 14910,
+          "sha256": "5c349cbba8f8c82e1a9f058b82e4ffa30b642e171ca63c39802696b1be5e0748"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-001.webm",
+          "start": 0.974,
+          "end": 4.974,
+          "bytes": 63574,
+          "sha256": "89917061cf0006fd9d5de5a3d303ca6c571f2eb85b1056081129955edb9b5ed6"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-002.webm",
+          "start": 4.974,
+          "end": 8.974,
+          "bytes": 65634,
+          "sha256": "dbec7ee7b01402c66684027deda27ac06bcff2b802a7451669d9d395bec0376c"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-003.webm",
+          "start": 8.974,
+          "end": 12.974,
+          "bytes": 65911,
+          "sha256": "a61cc42478027dd146cb8a24debce1932566631a510f95def34030a00a27d19b"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-004.webm",
+          "start": 12.974,
+          "end": 16.974,
+          "bytes": 67203,
+          "sha256": "fc692356678822e55eddcc47bebd99c8c24d47c6b7c5f1d0e7a468b58919a345"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-005.webm",
+          "start": 16.974,
+          "end": 20.974,
+          "bytes": 64313,
+          "sha256": "dfa7efa0ced974ed0ee8ab7803a4113993ffd4aeb56a74d0b90a3a5ba3022564"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-006.webm",
+          "start": 20.974,
+          "end": 24.974,
+          "bytes": 67286,
+          "sha256": "19d3597600cd1e70db42549afa57d2a707856750e7d6b60a8ebf6cee6a7ff428"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-007.webm",
+          "start": 24.974,
+          "end": 28.974,
+          "bytes": 64278,
+          "sha256": "85304b332286109aa13b1233bc48122e33a684412ead4647a48f5645fc93b82c"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-008.webm",
+          "start": 28.974,
+          "end": 32.974,
+          "bytes": 62175,
+          "sha256": "270761711384acbd53a3aa4dd21322c6abb1c4d16c9729da3cfe117cbe6952ca"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-009.webm",
+          "start": 32.974,
+          "end": 36.974,
+          "bytes": 64028,
+          "sha256": "a3e71c50c9dd40e5688dbd1b3e43095b9f92a36bc586034db0d6ad7f1c302eb4"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-010.webm",
+          "start": 36.974,
+          "end": 40.974,
+          "bytes": 68670,
+          "sha256": "217e3bd677e121a8c943893f8be1968c3a326d06841aae2fee124956b60e2bf0"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-011.webm",
+          "start": 40.974,
+          "end": 44.974,
+          "bytes": 62847,
+          "sha256": "ca49527310d290999baa698f5a7578c77510c2a0a97b31199e57c136504b9caa"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-012.webm",
+          "start": 44.974,
+          "end": 48.974,
+          "bytes": 68483,
+          "sha256": "b822680fc8226741cc3197989202802be37c8b4766b71c099dfecb7416530406"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-013.webm",
+          "start": 48.974,
+          "end": 52.974,
+          "bytes": 71992,
+          "sha256": "3387f17efedefb7e43b6e595635a1cd4823a6c18c7817577c7c3f949b4f19d1b"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-014.webm",
+          "start": 52.974,
+          "end": 56.974,
+          "bytes": 65433,
+          "sha256": "c62b38781271db0129c2e10caa5005098a3394655b24c201ef3a8d6c0f7f258f"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-015.webm",
+          "start": 56.974,
+          "end": 60.974,
+          "bytes": 63484,
+          "sha256": "dec2777336e87fb4ff5628dd16657af07113a8efdb20a819406207c014b8baf2"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-016.webm",
+          "start": 60.974,
+          "end": 64.974,
+          "bytes": 58384,
+          "sha256": "399a932ae70a81e3724b6121a5722ae592554144e5b2d30e4312e780084dc18f"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-017.webm",
+          "start": 64.974,
+          "end": 68.974,
+          "bytes": 69427,
+          "sha256": "4207ad08eff32d27451ea1c9a7871d31409f36675dd0c902559504c159d1d969"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-018.webm",
+          "start": 68.974,
+          "end": 72.974,
+          "bytes": 63134,
+          "sha256": "5fe6f38fa5337279184d1ffa3608f06fd0d17c7b6e64d9750bb755373a9d1cbc"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-019.webm",
+          "start": 72.974,
+          "end": 76.974,
+          "bytes": 67138,
+          "sha256": "81b1ace3b52f9fe55570044671cb1b1d7ab03ee371060ad98ebf0a756d8762a7"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-020.webm",
+          "start": 76.974,
+          "end": 80.974,
+          "bytes": 64468,
+          "sha256": "dfaf821cc75176380828c3b87cd344657417cee6bd5f61e2b1743a8f4df4179d"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-021.webm",
+          "start": 80.974,
+          "end": 84.974,
+          "bytes": 63767,
+          "sha256": "aaae7e71e9d87bf82ee0524406f2e5a54589665c961f928526d157041617d036"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-022.webm",
+          "start": 84.974,
+          "end": 88.974,
+          "bytes": 65053,
+          "sha256": "6fdf76c89a441b68ba28927c7214cf0a093d38b65a6bd10a07f37a22bfd87f1d"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-023.webm",
+          "start": 88.974,
+          "end": 92.974,
+          "bytes": 62378,
+          "sha256": "8b81e97438fd6fb8dac2aa498fb06a1d06e161842c02da93675dc284cb458f62"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-024.webm",
+          "start": 92.974,
+          "end": 96.974,
+          "bytes": 63672,
+          "sha256": "91ecec1d8dfaefe5cc3ad14be227b6065fef38279f23a41f49dcd165c95e4c21"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-025.webm",
+          "start": 96.974,
+          "end": 100.974,
+          "bytes": 63501,
+          "sha256": "125f0fa21dab329d5fdd4d0c06142757b740ea7e23adaa44eac12cf2f3be257d"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-026.webm",
+          "start": 100.974,
+          "end": 104.974,
+          "bytes": 60219,
+          "sha256": "c013ce18e2173bb441b9844f1a16e0252b8c0bdf62606d9a38c7b7fc732c8b10"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-027.webm",
+          "start": 104.974,
+          "end": 108.974,
+          "bytes": 64463,
+          "sha256": "df2807e5d414cbfa3c3cba5423d02cf563f980f2cfe4385f7da13db47bd462a6"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-028.webm",
+          "start": 108.974,
+          "end": 112.974,
+          "bytes": 60434,
+          "sha256": "ab2680e2d1ae91074e62603103b93e8de87fd454c1724093d924440e724f035b"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-029.webm",
+          "start": 112.974,
+          "end": 116.974,
+          "bytes": 66850,
+          "sha256": "1b69222f98cdd8d41267851059caedf123d5741df353f8194ed921e96cc3a402"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-030.webm",
+          "start": 116.974,
+          "end": 120.974,
+          "bytes": 63592,
+          "sha256": "8cf42958738aaa4acae3dbc57c63c2849143074a715b0982e10308baf41812b2"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-031.webm",
+          "start": 120.974,
+          "end": 124.974,
+          "bytes": 63529,
+          "sha256": "791d827ba1b9926622e771c1f2601c124d97e01c904a38a193543680a5872811"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-032.webm",
+          "start": 124.974,
+          "end": 128.974,
+          "bytes": 63928,
+          "sha256": "a4473e557bbb8e2a7256f8bc13e2e26fee051743adff1139b539545da79bfcea"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-033.webm",
+          "start": 128.974,
+          "end": 132.974,
+          "bytes": 64398,
+          "sha256": "2b43321e5a3af42ffe2ca9b4da04f5b19ccb45d1106c60bda0f77ecda94a15e5"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-034.webm",
+          "start": 132.974,
+          "end": 136.974,
+          "bytes": 64249,
+          "sha256": "3f3229c048ef03874673ac3958591a063c3766ca3ba236a9102d6fd204800506"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-035.webm",
+          "start": 136.974,
+          "end": 140.974,
+          "bytes": 65830,
+          "sha256": "f8eca07a4ee45c706fa44a7dff201fd14b096367831d49cdd96be9223d0c9eeb"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-036.webm",
+          "start": 140.974,
+          "end": 144.974,
+          "bytes": 67690,
+          "sha256": "5e68bba354552400a9c3ce4fb88a2eaf7664e3683a77cf6b0ad2caccc3154e22"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-037.webm",
+          "start": 144.974,
+          "end": 148.974,
+          "bytes": 65184,
+          "sha256": "2c1297b375d743d1396eb3c4d80ef32cf3ff09a101682da2e8ae4851486849e3"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-038.webm",
+          "start": 148.974,
+          "end": 152.974,
+          "bytes": 62114,
+          "sha256": "906d012b71b58a7edc6173f1d41a80a7666f685d82731abec0346e250b4c00a5"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-039.webm",
+          "start": 152.974,
+          "end": 156.974,
+          "bytes": 65716,
+          "sha256": "a975cc4031430baac29415289945c78a7fd2bb0c6fdb38f30d50d109be5d0f9d"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-040.webm",
+          "start": 156.974,
+          "end": 160.974,
+          "bytes": 63657,
+          "sha256": "d1128403b96352e915f98227d90554d0f54412c085d2022708be20ab21287443"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-041.webm",
+          "start": 160.974,
+          "end": 164.974,
+          "bytes": 64623,
+          "sha256": "3d600f394b598e25ab210b4ef3f10e16fb1187ca50f9715223d3b49ae2db1f93"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-042.webm",
+          "start": 164.974,
+          "end": 168.974,
+          "bytes": 61838,
+          "sha256": "697ac68a5bb2b2b4b3988c616bc91435a61688a9c07ceb43cceeaeab89936b2d"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-043.webm",
+          "start": 168.974,
+          "end": 172.974,
+          "bytes": 60401,
+          "sha256": "1b36469059c33ebef7d1d756b89b7263d5e19efe0e7826de5202a550eb7eb40f"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-044.webm",
+          "start": 172.974,
+          "end": 176.974,
+          "bytes": 60031,
+          "sha256": "d12a21dca7803c823ec99b2ecd5bae4f7f070f394ba41a7743abd43702b0bd44"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-045.webm",
+          "start": 176.974,
+          "end": 180.974,
+          "bytes": 60629,
+          "sha256": "7e9fc2fdea4c253844222243d1fe02243518a631fa1b2aacdb6a43e343a4335c"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-046.webm",
+          "start": 180.974,
+          "end": 184.974,
+          "bytes": 62083,
+          "sha256": "9e21dc78dde83e1bdb90234791f0140c8f73b6745de172b0df3cbbf277d62734"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-047.webm",
+          "start": 184.974,
+          "end": 188.974,
+          "bytes": 63421,
+          "sha256": "6c1e88d89d34253e8879b07f530342779c7a77b5549b641b9a244ae3eeff3b02"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-048.webm",
+          "start": 188.974,
+          "end": 192.974,
+          "bytes": 61739,
+          "sha256": "ea4896dd03cffa0573f78783dcf512ba06fcec5e7067cda7b55601689de119ff"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-049.webm",
+          "start": 192.974,
+          "end": 196.974,
+          "bytes": 63821,
+          "sha256": "7dab73b012835e40a0509fff7ebde21766c53fb618082d89f65a8a773a7d64a6"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-050.webm",
+          "start": 196.974,
+          "end": 200.974,
+          "bytes": 64472,
+          "sha256": "e275ac5f76a767e0a8d40dc88f7f8c0fda72818164c717270edc5936f0899320"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-051.webm",
+          "start": 200.974,
+          "end": 204.974,
+          "bytes": 64058,
+          "sha256": "0bdb368ff9d2492ca859e66d702492760455e18123edbd1818ea06228b4d5fe2"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-052.webm",
+          "start": 204.974,
+          "end": 208.974,
+          "bytes": 64710,
+          "sha256": "fb67b7721ca818bc9da0b02c653cdda1bfb428e86af39488aa560cfa221c1ef7"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-053.webm",
+          "start": 208.974,
+          "end": 212.974,
+          "bytes": 64768,
+          "sha256": "709e7d4a8f2b42158d28fc6a6dfd18060f187c7077a04cecfb0db71d8a82f25d"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-054.webm",
+          "start": 212.974,
+          "end": 216.974,
+          "bytes": 65791,
+          "sha256": "dbb82d6d7789bfcf521181c90a3f6781b9dc6548e6e57b16dd1e37cd5a3840ca"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-055.webm",
+          "start": 216.974,
+          "end": 220.974,
+          "bytes": 63875,
+          "sha256": "4950bb7ad7edae3bab99f11a5548afe57b0c844cd422e330548fdcb8dc43634b"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-056.webm",
+          "start": 220.974,
+          "end": 224.974,
+          "bytes": 62868,
+          "sha256": "2fd5badb4adc56ae6b3a85fdf3b40b81ff7dc1f6fa9b508e308aeb64012973b6"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-057.webm",
+          "start": 224.974,
+          "end": 228.974,
+          "bytes": 66460,
+          "sha256": "3c38fea1a9202bd6954e8de8444c43e7411df61509f2a8a3acc4984766eae2d1"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-058.webm",
+          "start": 228.974,
+          "end": 232.974,
+          "bytes": 64871,
+          "sha256": "7f742d2a080f8141d7e9fd13a038a611576e610970cb640eb3fb21c3fc9a8aad"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-059.webm",
+          "start": 232.974,
+          "end": 236.974,
+          "bytes": 63457,
+          "sha256": "53096ac1793733432bcd39089013a14b62bd813f5020d32d8cd3aa3bbe463c5a"
+        },
+        {
+          "path": "https://pub-a788df6a639f4574ba2a8225ecb7dcc3.r2.dev/simulations/battlefield-6/audio/audio-060.webm",
+          "start": 236.974,
+          "end": 237.014,
+          "bytes": 774,
+          "sha256": "0f92a2a54c11d6260836103aa055a8e25a1cd1fd872fefc0f0574257c8af640b"
+        }
+      ],
+      "timestampOffset": -3
+    }
+  },
+  "cacheRevision": "14337477176aa986",
+  "sourceStart": 3,
+  "sourceEnd": 240.014
+}
